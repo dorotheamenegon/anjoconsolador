@@ -1,6 +1,6 @@
-/* Service Worker do Anjo Consolador — arquivos publicados diretamente na raiz */
+/* Service Worker do Anjo Consolador — arquivos publicados na raiz */
 const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "raiz-corrigida-20261201-v2";
+const CACHE = CACHE_PREFIX + "raiz-corrigida-20261201-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -36,9 +36,9 @@ const ASSETS = [
   "./icone-192.png",
   "./icone-512.png",
   "./manifest.webmanifest",
-  "./pwa.js",
-  "./sw.js"
+  "./pwa.js"
 ];
+
 const OFFLINE_FALLBACK = new URL("index.html", self.registration.scope).href;
 
 self.addEventListener("install", (event) => {
@@ -64,6 +64,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
+
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
@@ -71,6 +72,7 @@ self.addEventListener("fetch", (event) => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(request);
     if (cached) return cached;
+
     try {
       const response = await fetch(request);
       if (response.ok && response.type !== "opaque") {

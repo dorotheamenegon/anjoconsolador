@@ -1,19 +1,25 @@
-CORRECAO DO ANJO CONSOLADOR - GITHUB PAGES
+ANJO CONSOLADOR — CORREÇÃO PARA GITHUB PAGES
 
-O repositorio atual tem os arquivos JavaScript, CSS e fontes diretamente na raiz,
-mas o index.html e o Service Worker antigos procuravam esses arquivos dentro de /assets.
+Por que esta correção existe:
+Os arquivos JavaScript, CSS e fontes foram enviados diretamente para a raiz do repositório.
+O index.html e o Service Worker anteriores procuravam esses arquivos dentro de ./assets/.
+Esta correção alinha os caminhos com a estrutura que já está publicada.
 
-Este pacote contem somente dois arquivos para substituir na raiz do repositorio:
+ARQUIVOS NESTE ZIP:
 - index.html
 - sw.js
 
 COMO APLICAR:
-1. Extraia este ZIP no computador.
+1. Extraia este ZIP.
 2. Abra https://github.com/dorotheamenegon/purgatorio
 3. Clique em Add file > Upload files.
-4. Envie os dois arquivos extraidos (index.html e sw.js) para a RAIZ do repositorio.
+4. Envie index.html e sw.js diretamente para a raiz do repositório.
 5. Confirme o commit na branch main.
-6. Aguarde o GitHub Pages publicar e abra https://dorotheamenegon.github.io/purgatorio/?v=2
+6. Aguarde a publicação do GitHub Pages.
+7. Abra https://dorotheamenegon.github.io/purgatorio/?atualizacao=3
 
-NAO crie uma pasta assets. Esta correcao faz o aplicativo usar os arquivos que ja estao na raiz.
-Nao apague os arquivos JS, CSS nem as fontes ja enviados.
+IMPORTANTE:
+- NÃO crie uma pasta assets.
+- NÃO apague nem mova os arquivos .js, .css ou as fontes já publicados.
+- Este pacote substitui apenas index.html e sw.js.
+- O Service Worker passa a armazenar os arquivos com os caminhos corretos da raiz.

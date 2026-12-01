@@ -1,26 +1,19 @@
-ANJO CONSOLADOR — PELAS ALMAS DO PURGATÓRIO
-Pacote estático para GitHub Pages. Depois da primeira abertura com internet, o conteúdo principal fica disponível offline.
+CORRECAO DO ANJO CONSOLADOR - GITHUB PAGES
 
-PUBLICAR NO GITHUB PAGES
-1. Crie um repositório no GitHub.
-2. Extraia este ZIP e envie o CONTEÚDO para a raiz do repositório (não envie o ZIP fechado).
-3. Confirme que index.html, sw.js, manifest.webmanifest e a pasta assets estão na raiz.
-4. No GitHub, abra Settings → Pages.
-5. Em Build and deployment, escolha Deploy from a branch.
-6. Selecione a branch main e a pasta / (root), depois salve.
-7. Aguarde a publicação e abra o endereço HTTPS gerado pelo GitHub.
+O repositorio atual tem os arquivos JavaScript, CSS e fontes diretamente na raiz,
+mas o index.html e o Service Worker antigos procuravam esses arquivos dentro de /assets.
 
-INSTALAR NO CELULAR OU COMPUTADOR
-- Android/Chrome: toque em “Instalar aplicativo” dentro do Anjo Consolador e confirme. Se a instalação automática não aparecer, use o menu ⋮ → Instalar aplicativo ou Adicionar à tela inicial.
-- iPhone/iPad: abra o endereço no Safari, toque em Compartilhar → Adicionar à Tela de Início → Adicionar.
-- Computador: use “Instalar aplicativo” no próprio app ou o ícone de instalação na barra de endereço do Chrome/Edge.
+Este pacote contem somente dois arquivos para substituir na raiz do repositorio:
+- index.html
+- sw.js
 
-FUNCIONAMENTO OFFLINE
-1. Abra o endereço publicado uma vez com internet.
-2. Aguarde aparecer “Pronto para usar offline”.
-3. Depois, o app pode ser aberto sem conexão; orações, fontes, ícones e arquivos essenciais ficam no aparelho.
-4. Favoritos, nome e preferências são guardados localmente neste aparelho e não são sincronizados entre dispositivos.
-5. Quando uma nova versão for publicada, o navegador baixa o novo pacote quando voltar a ficar online.
+COMO APLICAR:
+1. Extraia este ZIP no computador.
+2. Abra https://github.com/dorotheamenegon/purgatorio
+3. Clique em Add file > Upload files.
+4. Envie os dois arquivos extraidos (index.html e sw.js) para a RAIZ do repositorio.
+5. Confirme o commit na branch main.
+6. Aguarde o GitHub Pages publicar e abra https://dorotheamenegon.github.io/purgatorio/?v=2
 
-PRIVACIDADE E LIMITES
-O aplicativo estático não usa login, servidor ou banco de dados remoto. Os dados pessoais de uso ficam no armazenamento local do navegador.
+NAO crie uma pasta assets. Esta correcao faz o aplicativo usar os arquivos que ja estao na raiz.
+Nao apague os arquivos JS, CSS nem as fontes ja enviados.

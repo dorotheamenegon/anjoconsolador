@@ -1,13 +1,14 @@
-/* Service Worker do Anjo Consolador — arquivos publicados na raiz */
+/* Service Worker do Anjo Consolador — pré-cache integral para uso offline */
 const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "raiz-corrigida-20261201-v3";
+const CACHE = CACHE_PREFIX + "e306f8db9fd5";
 const ASSETS = [
   "./",
-  "./index.html",
-  "./404.html",
-  "./.nojekyll",
+  "./icone-180.png",
+  "./icone-192.png",
+  "./icone-512.png",
   "./index-0eaa774c.js",
   "./index-BwNe4oSB.css",
+  "./index.html",
   "./literata-latin-400-italic-BxdXY0No.woff2",
   "./literata-latin-400-italic-xjtKbHx7.woff",
   "./literata-latin-400-normal-CLtNJ872.woff2",
@@ -20,6 +21,7 @@ const ASSETS = [
   "./literata-latin-ext-400-normal-D5BsCrMl.woff2",
   "./literata-latin-ext-600-normal-DYcsrkT4.woff",
   "./literata-latin-ext-600-normal-iLkdh2tW.woff2",
+  "./manifest.webmanifest",
   "./outfit-latin-400-normal-BGsTXAXT.woff2",
   "./outfit-latin-400-normal-DMwTpYkH.woff",
   "./outfit-latin-500-normal-ClnHRwRh.woff",
@@ -32,13 +34,8 @@ const ASSETS = [
   "./outfit-latin-ext-500-normal-zeox_O30.woff2",
   "./outfit-latin-ext-600-normal-B85nYjL1.woff2",
   "./outfit-latin-ext-600-normal-CWJcPgd7.woff",
-  "./icone-180.png",
-  "./icone-192.png",
-  "./icone-512.png",
-  "./manifest.webmanifest",
   "./pwa.js"
 ];
-
 const OFFLINE_FALLBACK = new URL("index.html", self.registration.scope).href;
 
 self.addEventListener("install", (event) => {
@@ -50,39 +47,50 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(
-        keys
-          .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE)
-          .map((key) => caches.delete(key))
-      ))
-      .then(() => self.clients.claim())
-  );
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys
+      .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE)
+      .map((key) => caches.delete(key)));
+    await self.clients.claim();
+    const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+    for (const client of windows) {
+      client.postMessage({ type: "ANJO_OFFLINE_CACHE_READY", ready: true, cache: CACHE });
+    }
+  })());
+});
+
+// Confirma que todos os recursos necessários estão realmente no cache.
+self.addEventListener("message", (event) => {
+  if (!event.data || event.data.type !== "ANJO_CHECK_OFFLINE_CACHE") return;
+  const port = event.ports && event.ports[0];
+  if (!port) return;
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    const missing = [];
+    for (const asset of ASSETS) {
+      const url = new URL(asset, self.registration.scope).href;
+      if (!(await cache.match(url))) missing.push(asset);
+    }
+    port.postMessage({ type: "ANJO_OFFLINE_CACHE_STATUS", ready: missing.length === 0, cache: CACHE, missing });
+  })());
 });
 
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
-
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(request);
     if (cached) return cached;
-
     try {
       const response = await fetch(request);
-      if (response.ok && response.type !== "opaque") {
-        await cache.put(request, response.clone());
-      }
+      if (response.ok && response.type !== "opaque") await cache.put(request, response.clone());
       return response;
     } catch {
-      if (request.mode === "navigate") {
-        return (await cache.match(OFFLINE_FALLBACK)) || Response.error();
-      }
+      if (request.mode === "navigate") return (await cache.match(OFFLINE_FALLBACK)) || Response.error();
       return Response.error();
     }
   })());

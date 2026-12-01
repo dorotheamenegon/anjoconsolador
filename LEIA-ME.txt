@@ -1,25 +1,19 @@
-ANJO CONSOLADOR — CORREÇÃO PARA GITHUB PAGES
+ANJO CONSOLADOR — PUBLICAÇÃO NO GITHUB PAGES
 
-Por que esta correção existe:
-Os arquivos JavaScript, CSS e fontes foram enviados diretamente para a raiz do repositório.
-O index.html e o Service Worker anteriores procuravam esses arquivos dentro de ./assets/.
-Esta correção alinha os caminhos com a estrutura que já está publicada.
+Este ZIP contém o aplicativo web estático completo. Os arquivos ficam diretamente na raiz do pacote (não existe pasta assets).
 
-ARQUIVOS NESTE ZIP:
-- index.html
-- sw.js
+PUBLICAR
+1. Extraia o ZIP.
+2. Envie todo o conteúdo extraído para a raiz do repositório GitHub, branch main.
+3. Em Settings > Pages, selecione Deploy from a branch, main e /(root).
+4. Aguarde a publicação HTTPS.
 
-COMO APLICAR:
-1. Extraia este ZIP.
-2. Abra https://github.com/dorotheamenegon/purgatorio
-3. Clique em Add file > Upload files.
-4. Envie index.html e sw.js diretamente para a raiz do repositório.
-5. Confirme o commit na branch main.
-6. Aguarde a publicação do GitHub Pages.
-7. Abra https://dorotheamenegon.github.io/purgatorio/?atualizacao=3
+BAIXAR / INSTALAR
+Use o botão “Baixar aplicativo” que aparece no cabeçalho. Em navegadores compatíveis ele abre a instalação nativa. No iPhone/iPad, mostra as instruções para Safari > Compartilhar > Adicionar à Tela de Início.
 
-IMPORTANTE:
-- NÃO crie uma pasta assets.
-- NÃO apague nem mova os arquivos .js, .css ou as fontes já publicados.
-- Este pacote substitui apenas index.html e sw.js.
-- O Service Worker passa a armazenar os arquivos com os caminhos corretos da raiz.
+OFFLINE
+1. O primeiro acesso precisa de internet.
+2. Aguarde aparecer “Pronto para usar offline”. A confirmação é feita por mensagem do Service Worker ativo, que confere todos os arquivos pré-carregados no cache.
+3. Depois disso, abra o app em modo avião: HTML, JavaScript, CSS, fontes, ícones, manifesto e conteúdo das orações ficam no aparelho.
+4. Favoritos e preferências ficam salvos localmente.
+5. Uma nova versão atualiza o cache quando o aparelho voltar a ficar online.

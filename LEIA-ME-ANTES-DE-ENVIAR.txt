@@ -1,0 +1,44 @@
+ANJO CONSOLADOR — PACOTE COMPLETO PARA GITHUB PAGES
+
+IMPORTANTE: este pacote já tem o index.html na RAIZ.
+A pasta codigo-fonte é apenas uma cópia do projeto editável. Ela não é a pasta que o GitHub Pages deve usar como raiz.
+
+COMO PUBLICAR (PARA EVITAR O ERRO 404)
+1. Extraia este ZIP no computador.
+2. Abra a pasta extraída. Você deve ver index.html, 404.html, sw.js, pwa.js,
+   manifest.webmanifest, os ícones e a pasta assets no mesmo nível.
+3. Abra seu repositório no GitHub e escolha Add file > Upload files.
+4. Envie os itens da RAIZ extraída: index.html, 404.html, .nojekyll,
+   sw.js, pwa.js, manifest.webmanifest, icone-180.png, icone-192.png,
+   icone-512.png, assets/ e os arquivos LEIA-ME.
+   A pasta codigo-fonte é opcional; ela contém o projeto para futuras alterações.
+5. NÃO envie o ZIP fechado. NÃO coloque esses arquivos dentro de outra pasta.
+   NÃO escolha dist-github como subpasta no GitHub Pages.
+6. Faça Commit changes na branch main.
+7. No repositório, abra Settings > Pages.
+8. Em Build and deployment, escolha Deploy from a branch.
+9. Selecione Branch: main e Folder: /(root). Salve.
+10. Aguarde o GitHub concluir a publicação e abra o endereço HTTPS indicado em Settings > Pages.
+
+COMO CONFERIR ANTES DO COMMIT
+Na página principal do repositório, index.html precisa aparecer logo na lista
+principal de arquivos, não dentro de codigo-fonte/ ou dist-github/.
+
+INSTALAR O APLICATIVO
+- Android/Chrome: abra o Anjo Consolador e toque em “Instalar aplicativo”.
+- iPhone/iPad: abra o endereço no Safari > Compartilhar > Adicionar à Tela de Início.
+- Computador: use o botão do aplicativo ou o ícone de instalação do Chrome/Edge.
+
+USO OFFLINE
+1. Abra o aplicativo publicado uma vez com internet.
+2. Aguarde aparecer “Pronto para usar offline”.
+3. Depois, o aplicativo pode ser aberto sem conexão, com as orações e recursos
+   incluídos nesta versão.
+4. Favoritos, nome e preferências ficam salvos no próprio aparelho e não são
+   sincronizados entre dispositivos.
+
+CÓDIGO-FONTE
+A pasta codigo-fonte contém package.json, package-lock.json, src/, github/,
+public/, scripts/ e as configurações necessárias para futuras compilações.
+Para gerar uma nova versão, instale as dependências com npm ci e execute
+npm run build:github. O resultado será criado em dist-github/.

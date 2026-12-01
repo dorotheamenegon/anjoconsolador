@@ -1,0 +1,27 @@
+{
+  "name": "Anjo Consolador — Pelas almas do purgatório",
+  "short_name": "Anjo Consolador",
+  "description": "Orações pelas almas do purgatório, para rezar no celular, também sem internet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#140e0c",
+  "theme_color": "#140e0c",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "prefer_related_applications": false
+}

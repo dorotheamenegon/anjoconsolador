@@ -1,19 +1,17 @@
-ANJO CONSOLADOR — PUBLICAÇÃO NO GITHUB PAGES
+ANJO CONSOLADOR - AJUSTE DE LARGURA PARA COMPUTADOR E TABLET
 
-Este ZIP contém o aplicativo web estático completo. Os arquivos ficam diretamente na raiz do pacote (não existe pasta assets).
+Este pacote corrige o espaco excessivo nas laterais em telas grandes.
+No celular, a largura permanece compacta e confortavel.
+No computador, a area do aplicativo passa a ocupar ate 80rem; as oracoes
+ficam em uma coluna de leitura mais larga, com limite para nao esticar demais.
 
-PUBLICAR
-1. Extraia o ZIP.
-2. Envie todo o conteúdo extraído para a raiz do repositório GitHub, branch main.
-3. Em Settings > Pages, selecione Deploy from a branch, main e /(root).
-4. Aguarde a publicação HTTPS.
+COMO APLICAR NO GITHUB:
+1. Extraia este ZIP.
+2. Abra https://github.com/dorotheamenegon/purgatorio
+3. Use Add file > Upload files.
+4. Envie index.html, sw.js e desktop-layout.css diretamente para a raiz.
+5. Confirme o commit na branch main.
+6. Aguarde o Pages publicar e abra o endereco com ?layout=wide1.
 
-BAIXAR / INSTALAR
-Use o botão “Baixar aplicativo” que aparece no cabeçalho. Em navegadores compatíveis ele abre a instalação nativa. No iPhone/iPad, mostra as instruções para Safari > Compartilhar > Adicionar à Tela de Início.
-
-OFFLINE
-1. O primeiro acesso precisa de internet.
-2. Aguarde aparecer “Pronto para usar offline”. A confirmação é feita por mensagem do Service Worker ativo, que confere todos os arquivos pré-carregados no cache.
-3. Depois disso, abra o app em modo avião: HTML, JavaScript, CSS, fontes, ícones, manifesto e conteúdo das orações ficam no aparelho.
-4. Favoritos e preferências ficam salvos localmente.
-5. Uma nova versão atualiza o cache quando o aparelho voltar a ficar online.
+Nao apague nem mova os arquivos JS, CSS, fontes ou icones existentes.
+Nao crie pasta assets. O novo CSS entra no cache offline do Service Worker.

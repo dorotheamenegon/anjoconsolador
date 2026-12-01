@@ -1,8 +1,9 @@
 /* Service Worker do Anjo Consolador — pré-cache integral para uso offline */
 const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "e306f8db9fd5";
+const CACHE = CACHE_PREFIX + "desktop-wide-20261201-v1";
 const ASSETS = [
   "./",
+  "./desktop-layout.css",
   "./icone-180.png",
   "./icone-192.png",
   "./icone-512.png",

@@ -1,0 +1,32 @@
+/* Anjo Consolador - layout responsivo para telas maiores. */
+@media (min-width: 768px) {
+  #root > div.mx-auto.min-h-dvh.max-w-lg {
+    width: min(96vw, 80rem);
+    max-width: min(96vw, 80rem);
+  }
+
+  /* Mantem cabecalho e listas alinhados, aproveitando melhor a tela. */
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header,
+  #root > div.mx-auto.min-h-dvh.max-w-lg > div {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+  }
+
+  /* A leitura das oracoes fica mais larga, mas sem linhas interminaveis. */
+  #root > div.mx-auto.min-h-dvh.max-w-lg > article {
+    width: 100%;
+    max-width: 64rem;
+    margin-inline: auto;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > article .font-serif {
+    max-width: 72ch;
+  }
+
+  /* Navegacao inferior centrada e proporcional a area ampliada. */
+  #root > div.mx-auto.min-h-dvh.max-w-lg > nav > div {
+    width: min(92vw, 64rem);
+    max-width: 64rem;
+  }
+}

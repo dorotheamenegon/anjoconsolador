@@ -1,17 +1,27 @@
-ANJO CONSOLADOR - AJUSTE DE LARGURA PARA COMPUTADOR E TABLET
+ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÕES COMPLEMENTARES
 
-Este pacote corrige o espaco excessivo nas laterais em telas grandes.
-No celular, a largura permanece compacta e confortavel.
-No computador, a area do aplicativo passa a ocupar ate 80rem; as oracoes
-ficam em uma coluna de leitura mais larga, com limite para nao esticar demais.
+Esta atualização acrescenta:
+- Oração por todas as almas do Purgatório.
+- Oração pelos pais falecidos.
+- Oração por um filho falecido.
+- Oração por uma pessoa há pouco falecida (com campo para o nome).
+- Súplicas em favor das almas do Purgatório.
+- Oração a São Miguel Arcanjo pelas almas.
+- Oração a Cristo Redentor, com sete invocações.
 
-COMO APLICAR NO GITHUB:
+Para evitar duplicações, a Salve-Rainha pelos mortos, a oração pelas almas esquecidas,
+a Ladainha pelos fiéis defuntos e o De profundis permanecem como os registros já existentes.
+A Salve-Rainha e a oração pelas almas esquecidas agora aparecem agrupadas em
+ "Orações complementares"  junto às outras devoções.
+
+Para atualizar o repositório GitHub Pages atual:
 1. Extraia este ZIP.
-2. Abra https://github.com/dorotheamenegon/purgatorio
-3. Use Add file > Upload files.
-4. Envie index.html, sw.js e desktop-layout.css diretamente para a raiz.
-5. Confirme o commit na branch main.
-6. Aguarde o Pages publicar e abra o endereco com ?layout=wide1.
+2. Envie index.html, 404.html, index-oracoes-20261202-oracoes-complementares.js e sw.js
+   diretamente para a raiz do repositório.
+3. Substitua os arquivos com o mesmo nome e adicione o novo JavaScript.
+4. Confirme o Commit changes e aguarde a publicação.
+5. Abra https://dorotheamenegon.github.io/purgatorio/?oracoes-complementares=1
+6. Aguarde o aviso "Pronto para usar offline".
 
-Nao apague nem mova os arquivos JS, CSS, fontes ou icones existentes.
-Nao crie pasta assets. O novo CSS entra no cache offline do Service Worker.
+Não crie a pasta assets. Não apague CSS, fontes, ícones, manifest.webmanifest ou pwa.js.
+A atualização preserva o botão de instalação, o layout e as coleções do Mês das Almas.

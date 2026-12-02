@@ -1,14 +1,14 @@
 /* Service Worker do Anjo Consolador — pré-cache integral para uso offline */
 const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "desktop-wide-20261201-v1";
+const CACHE = CACHE_PREFIX + "ac0d86a57288";
 const ASSETS = [
   "./",
   "./desktop-layout.css",
   "./icone-180.png",
   "./icone-192.png",
   "./icone-512.png",
-  "./index-0eaa774c.js",
   "./index-BwNe4oSB.css",
+  "./index-oracoes-20261202-oracoes-complementares.js",
   "./index.html",
   "./literata-latin-400-italic-BxdXY0No.woff2",
   "./literata-latin-400-italic-xjtKbHx7.woff",

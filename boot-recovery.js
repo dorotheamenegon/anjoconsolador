@@ -1,7 +1,7 @@
 const root = document.getElementById("root");
 const errorBox = document.getElementById("anjo-boot-error");
 const errorText = document.getElementById("anjo-boot-error-text");
-const marker = "anjo-consolador-recovery-20261202-v2";
+const marker = "anjo-consolador-recovery-20261203-v3";
 
 function showBootError(message) {
   if (errorBox) errorBox.hidden = false;
@@ -61,7 +61,7 @@ async function boot() {
       location.reload();
       return;
     }
-    await import("./index-oracoes-20261202-estavel.js");
+    await import("./index-oracoes-20261203-organizado.js");
     await import("./pwa.js");
   } catch (error) {
     showBootError([error && error.message ? error.message : "Não foi possível carregar os arquivos do aplicativo.", error && error.stack].filter(Boolean).join("\n\n"));

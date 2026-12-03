@@ -1,6 +1,6 @@
 /* Service Worker do Anjo Consolador — pre-cache integral para uso offline */
-const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "4d84ed371645";
+const CACHE_PREFIX = "anjo-consolador-"
+const CACHE = CACHE_PREFIX + "fc8077721de4";
 const ASSETS = [
   "./",
   "./boot-recovery.js",
@@ -9,7 +9,7 @@ const ASSETS = [
   "./icone-192.png",
   "./icone-512.png",
   "./index-BwNe4oSB.css",
-  "./index-oracoes-20261202-recuperado.js",
+  "./index-oracoes-20261202-estavel.js",
   "./index.html",
   "./literata-latin-400-italic-BxdXY0No.woff2",
   "./literata-latin-400-italic-xjtKbHx7.woff",

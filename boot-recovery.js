@@ -1,19 +1,19 @@
 const root = document.getElementById("root");
 const errorBox = document.getElementById("anjo-boot-error");
 const errorText = document.getElementById("anjo-boot-error-text");
-const marker = "anjo-consolador-recovery-20261202-v1";
+const marker = "anjo-consolador-recovery-20261202-v2";
 
 function showBootError(message) {
   if (errorBox) errorBox.hidden = false;
-  if (errorText) errorText.textContent = message || "O conteúdo não conseguiu iniciar.";
+  if (errorText) { errorText.textContent = message || "O conteúdo não conseguiu iniciar."; errorText.style.whiteSpace = "pre-wrap"; errorText.style.overflowWrap = "anywhere"; errorText.style.maxHeight = "32vh"; errorText.style.overflow = "auto"; }
 }
 
 window.addEventListener("error", (event) => {
-  if (event instanceof ErrorEvent) showBootError(event.message || "Falha ao carregar o JavaScript.");
+  if (event instanceof ErrorEvent) showBootError([event.message || "Falha ao carregar o JavaScript.", event.error && event.error.stack].filter(Boolean).join("\n\n"));
 });
 window.addEventListener("unhandledrejection", (event) => {
   const reason = event.reason;
-  showBootError(reason && reason.message ? reason.message : "Falha inesperada ao iniciar o aplicativo.");
+  showBootError([reason && reason.message ? reason.message : "Falha inesperada ao iniciar o aplicativo.", reason && reason.stack].filter(Boolean).join("\n\n"));
 });
 
 setTimeout(() => {
@@ -48,7 +48,7 @@ async function clearStaleAppVersionOnce() {
   if ("caches" in window) {
     const keys = await caches.keys();
     for (const key of keys) {
-      if (key.startsWith("almas-")) changed = (await caches.delete(key)) || changed;
+      if (key.startsWith("anjo-consolador-")) changed = (await caches.delete(key)) || changed;
     }
   }
   return changed;
@@ -61,10 +61,10 @@ async function boot() {
       location.reload();
       return;
     }
-    await import("./index-oracoes-20261202-recuperado.js");
+    await import("./index-oracoes-20261202-estavel.js");
     await import("./pwa.js");
   } catch (error) {
-    showBootError(error && error.message ? error.message : "Não foi possível carregar os arquivos do aplicativo.");
+    showBootError([error && error.message ? error.message : "Não foi possível carregar os arquivos do aplicativo.", error && error.stack].filter(Boolean).join("\n\n"));
   }
 }
 

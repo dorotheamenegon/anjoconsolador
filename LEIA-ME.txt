@@ -1,27 +1,31 @@
-ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÕES COMPLEMENTARES
+ANJO CONSOLADOR — PACOTE COMPLETO PARA GITHUB PAGES
+Endereco deste projeto: https://dorotheamenegon.github.io/anjoconsolador/
 
-Esta atualização acrescenta:
-- Oração por todas as almas do Purgatório.
-- Oração pelos pais falecidos.
-- Oração por um filho falecido.
-- Oração por uma pessoa há pouco falecida (com campo para o nome).
-- Súplicas em favor das almas do Purgatório.
-- Oração a São Miguel Arcanjo pelas almas.
-- Oração a Cristo Redentor, com sete invocações.
+CONTEUDO
+- Todas as oracoes e devocoes das atualizacoes anteriores.
+- Novena das Almas de Santo Afonso (9 dias).
+- Mes das Almas: ciclo existente de 31 dias, ciclo tradicional de 30 dias e oracoes complementares.
+- Vias-Sacras, oracoes diarias, oracoes por intencao e visita a sepultura.
+- Preparacao para uma boa morte, Coloquios com o Crucifixo, Ladainha para a boa morte e Oficio da Agonia/assistencia aos moribundos.
+- Botao de instalacao, layout aprovado, fontes, icones e Service Worker.
 
-Para evitar duplicações, a Salve-Rainha pelos mortos, a oração pelas almas esquecidas,
-a Ladainha pelos fiéis defuntos e o De profundis permanecem como os registros já existentes.
-A Salve-Rainha e a oração pelas almas esquecidas agora aparecem agrupadas em
- "Orações complementares"  junto às outras devoções.
-
-Para atualizar o repositório GitHub Pages atual:
+PUBLICAR NO REPOSITORIO ATUAL
 1. Extraia este ZIP.
-2. Envie index.html, 404.html, index-oracoes-20261202-oracoes-complementares.js e sw.js
-   diretamente para a raiz do repositório.
-3. Substitua os arquivos com o mesmo nome e adicione o novo JavaScript.
-4. Confirme o Commit changes e aguarde a publicação.
-5. Abra https://dorotheamenegon.github.io/purgatorio/?oracoes-complementares=1
-6. Aguarde o aviso "Pronto para usar offline".
+2. Abra https://github.com/dorotheamenegon/anjoconsolador
+3. Envie o CONTEUDO extraido diretamente para a raiz da branch main, substituindo os arquivos com o mesmo nome.
+4. Nao coloque os arquivos dentro de uma subpasta e nao envie o ZIP fechado.
+5. Em Settings > Pages, confirme branch main e /(root).
+6. Aguarde a publicacao terminar.
 
-Não crie a pasta assets. Não apague CSS, fontes, ícones, manifest.webmanifest ou pwa.js.
-A atualização preserva o botão de instalação, o layout e as coleções do Mês das Almas.
+RECUPERACAO DA TELA EM BRANCO
+O novo index.html carrega um modulo de recuperacao. Quando estiver online, ele remove uma vez o Service Worker/cache antigo deste aplicativo, recarrega e inicia a versao nova. Se o JavaScript falhar, aparece uma mensagem de diagnostico em vez de uma tela vazia.
+Depois de publicar, abra primeiro em uma janela privada ou limpe os dados do site no navegador para evitar uma pagina antiga presa no cache.
+
+OFFLINE E INSTALACAO
+1. O primeiro acesso deve ser feito com internet.
+2. Aguarde aparecer Pronto para usar offline.
+3. Depois teste em modo aviao.
+4. O botao Baixar aplicativo instala o PWA nos navegadores compativeis; no iPhone, use Safari > Compartilhar > Adicionar a Tela de Inicio.
+5. O cache inclui HTML, JavaScript, CSS, fontes, icones, manifesto, modulo de recuperacao e PWA.
+
+Nota editorial: referencias a indulgencias presentes nos livros antigos foram tratadas como historicas, nao como condicoes atuais.

@@ -1,14 +1,15 @@
-/* Service Worker do Anjo Consolador — pré-cache integral para uso offline */
+/* Service Worker do Anjo Consolador — pre-cache integral para uso offline */
 const CACHE_PREFIX = "almas-";
-const CACHE = CACHE_PREFIX + "ac0d86a57288";
+const CACHE = CACHE_PREFIX + "4d84ed371645";
 const ASSETS = [
   "./",
+  "./boot-recovery.js",
   "./desktop-layout.css",
   "./icone-180.png",
   "./icone-192.png",
   "./icone-512.png",
   "./index-BwNe4oSB.css",
-  "./index-oracoes-20261202-oracoes-complementares.js",
+  "./index-oracoes-20261202-recuperado.js",
   "./index.html",
   "./literata-latin-400-italic-BxdXY0No.woff2",
   "./literata-latin-400-italic-xjtKbHx7.woff",
@@ -38,30 +39,18 @@ const ASSETS = [
   "./pwa.js"
 ];
 const OFFLINE_FALLBACK = new URL("index.html", self.registration.scope).href;
-
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE)
-      .then((cache) => cache.addAll(ASSETS))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
-
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys
-      .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE)
-      .map((key) => caches.delete(key)));
+    await Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key)));
     await self.clients.claim();
     const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
-    for (const client of windows) {
-      client.postMessage({ type: "ANJO_OFFLINE_CACHE_READY", ready: true, cache: CACHE });
-    }
+    for (const client of windows) client.postMessage({ type: "ANJO_OFFLINE_CACHE_READY", ready: true, cache: CACHE });
   })());
 });
-
-// Confirma que todos os recursos necessários estão realmente no cache.
 self.addEventListener("message", (event) => {
   if (!event.data || event.data.type !== "ANJO_CHECK_OFFLINE_CACHE") return;
   const port = event.ports && event.ports[0];
@@ -76,7 +65,6 @@ self.addEventListener("message", (event) => {
     port.postMessage({ type: "ANJO_OFFLINE_CACHE_STATUS", ready: missing.length === 0, cache: CACHE, missing });
   })());
 });
-
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;

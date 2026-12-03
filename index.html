@@ -4,10 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Anjo Consolador — Pelas almas do purgatório</title>
-    <meta
-      name="description"
-      content="Orações pelas almas do purgatório, para rezar no celular, também sem internet."
-    />
+    <meta name="description" content="Orações pelas almas do purgatório, para rezar no celular, também sem internet." />
     <meta name="theme-color" content="#140e0c" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -16,12 +13,26 @@
     <link rel="icon" type="image/png" href="./icone-192.png" />
     <link rel="apple-touch-icon" href="./icone-180.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <script type="module" crossorigin src="./index-oracoes-20261202-oracoes-complementares.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-BwNe4oSB.css">
-    <link rel="stylesheet" href="./desktop-layout.css">
+    <link rel="stylesheet" href="./index-BwNe4oSB.css" />
+    <link rel="stylesheet" href="./desktop-layout.css" />
+    <style>
+      #anjo-boot-fallback{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;color:#f4ecdf;font-family:Outfit,system-ui,sans-serif}
+      #anjo-boot-fallback h1{font:400 30px/1.2 Literata,Georgia,serif;margin:0 0 12px}
+      #anjo-boot-fallback p{max-width:460px;color:#b7a894;line-height:1.55;margin:0}
+      #anjo-boot-error{position:fixed;inset:auto 16px 18px;z-index:99999;max-width:560px;margin:auto;padding:18px;border:1px solid #8c7340;border-radius:18px;background:#241815;color:#f4ecdf;box-shadow:0 12px 40px #0008;font:14px/1.5 Outfit,system-ui,sans-serif}
+      #anjo-boot-error[hidden]{display:none}
+      #anjo-boot-error button{margin-top:12px;border:1px solid #8c7340;border-radius:999px;padding:10px 16px;background:#c6a15a;color:#140e0c;font:500 14px Outfit,system-ui,sans-serif;cursor:pointer}
+    </style>
   </head>
-  <body>
-    <div id="root"></div>
-    <script defer src="./pwa.js"></script>
+  <body style="margin:0;background:#140e0c">
+    <div id="root">
+      <div id="anjo-boot-fallback"><h1>Anjo Consolador</h1><p>Preparando as orações e devoções…</p></div>
+    </div>
+    <section id="anjo-boot-error" hidden role="alert">
+      <strong>O Anjo Consolador não conseguiu iniciar.</strong>
+      <p id="anjo-boot-error-text">Verifique sua conexão e tente novamente.</p>
+      <button type="button" onclick="try{localStorage.removeItem('anjo-consolador-recovery-20261202-v1')}catch(e){};location.reload()">Reiniciar aplicativo</button>
+    </section>
+    <script type="module" src="./boot-recovery.js"></script>
   </body>
 </html>

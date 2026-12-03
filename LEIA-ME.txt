@@ -1,29 +1,25 @@
-ANJO CONSOLADOR — CORREÇÃO E ORGANIZAÇÃO DO MÊS DAS ALMAS
+ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÕES PARA CADA DIA DA SEMANA
 
-O QUE FOI CORRIGIDO
-A sequência de 30 meditações estava inserida como uma lista dentro de outra lista.
-O filtro descartava essa lista e por isso a apresentação, o dia e o índice não abriam.
-Agora cada uma das 30 meditações é um registro individual da biblioteca.
+Esta atualização cria um botão exclusivo no painel Mês das Almas chamado
+"Orações para cada dia da semana". O botão abre somente estas sete orações:
+- Domingo — pelo sangue derramado no Horto
+- Segunda-feira — pela flagelação
+- Terça-feira — pela coroação de espinhos
+- Quarta-feira — pelo caminho da Cruz
+- Quinta-feira — pela instituição da Eucaristia
+- Sexta-feira — pela Paixão e pelas santas Chagas
+- Sábado — pelo lado de Cristo e por Maria
 
-COMO FICOU O BOTÃO MÊS DAS ALMAS
-- Meditação do dia: destaque automático do dia correspondente (1 a 30).
-- Ver os 30 dias: índice completo das meditações de novembro.
-- Apresentação do mês: texto introdutório da devoção.
-- Novenas: novena de Santo Afonso e novena do Padre Victor Jouet.
-- Orações complementares: orações por intenção, Coroa dos Defuntos, orações semanais,
-  preparação para a boa morte, Ofício da Agonia e demais orações complementares.
-- O exercício mensal antigo de 31 dias permanece acessível separadamente.
-- Outras orações diárias, visitas, cantos e devoções ficam acessíveis pelo atalho Outras orações e devoções, na coleção Almas.
+As sete orações têm grupo próprio, separado das demais orações complementares.
+O botão "Orações complementares" permanece disponível.
 
-PUBLICAÇÃO
+PARA ATUALIZAR O REPOSITÓRIO:
 1. Extraia o ZIP.
-2. Envie TODO o conteúdo para a raiz do repositório anjoconsolador.
-3. Substitua arquivos de mesmo nome e confirme Commit changes.
-4. Não crie pasta assets.
-5. Em Settings > Pages, mantenha branch main e pasta /(root).
-6. Abra https://dorotheamenegon.github.io/anjoconsolador/?organizado=1 após a publicação.
+2. Envie index.html, 404.html, boot-recovery.js,
+   index-oracoes-20261203-oracoes-semanais.js e sw.js para a raiz do repositório.
+3. Substitua os arquivos de mesmo nome e adicione o novo JavaScript.
+4. Faça Commit changes.
+5. Abra https://dorotheamenegon.github.io/anjoconsolador/
 
-OFFLINE
-O Service Worker tem um novo identificador de cache e pré-carrega todos os recursos
-necessários. A primeira abertura após publicar precisa de internet. Aguarde "Pronto para
-usar offline" antes de testar em modo avião.
+Não crie uma pasta assets. Não apague CSS, fontes, ícones, manifesto ou pwa.js.
+O cache offline foi atualizado para incluir o novo bundle.

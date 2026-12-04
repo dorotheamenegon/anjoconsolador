@@ -1,17 +1,31 @@
-ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÃO PARA O DIA DO ANIVERSÁRIO
+ANJO CONSOLADOR — COMPLEMENTO DA NOVENA EM HONRA DE SÃO JOSÉ
 
-Foi acrescentada uma oração para o dia do aniversário, com renovação das promessas
-feitas no Batismo. A oração recorda a graça do Batismo, reconhece a infidelidade às
-promessas, renuncia novamente a Satanás, às suas pompas e às suas obras e reafirma
-a consagração ao serviço de Jesus Cristo.
+Foram acrescentados quatro registros ao botão São José:
 
-Localização: Almas > Datas especiais > Oração para o dia do aniversário.
+1. Gozos em honra do excelso Patriarca São José:
+   cântico com refrão, antífona, versículo e oração final. A antífona e a coleta
+   latinas da fonte também foram preservadas em nota junto à tradução portuguesa.
 
-A edição original recomenda receber a Sagrada Comunhão neste dia. Essa indicação foi
-mantida como nota editorial. A referência bíblica a Oseias VII, 18 foi conservada
-como aparece na transcrição fornecida.
+2. Letrilha em honra de São José:
+   cântico meditativo separado dos Gozos.
 
-Para atualizar o repositório GitHub Pages:
+3. Sufrágios pelos associados falecidos:
+   orientação para Missa ou responso, Salmo 129 (De profundis), preces pelos associados
+   falecidos, oração por uma pessoa em particular e indicação de sufrágio mensal.
+
+4. Conclusão — Ite ad Joseph:
+   exortação dirigida a crianças e jovens, pais e responsáveis, almas que aspiram à
+   perfeição, justos, pecadores, atribulados, pobres, aflitos e moribundos.
+
+Os Gozos foram colocados junto à Novena em honra de São José — 9 dias.
+Os sufrágios e a conclusão têm grupos próprios dentro do botão São José.
+O conteúdo da novena e as demais devoções existentes foram preservados.
+
+A tradução foi preparada a partir da transcrição fornecida. A grafia foi normalizada
+em português; a estrutura dos versos e o refrão foram mantidos. Onde o OCR era
+visivelmente defeituoso, foi adotada a leitura coerente com o contexto devocional.
+
+Para atualizar o GitHub Pages:
 1. Extraia o ZIP de atualização.
 2. Envie index.html, 404.html, boot-recovery.js, o novo bundle JavaScript e sw.js
    diretamente para a raiz do repositório.

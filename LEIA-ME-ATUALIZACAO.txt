@@ -1,0 +1,23 @@
+ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÃO PARA O DIA DO ANIVERSÁRIO
+
+Foi acrescentada uma oração para o dia do aniversário, com renovação das promessas
+feitas no Batismo. A oração recorda a graça do Batismo, reconhece a infidelidade às
+promessas, renuncia novamente a Satanás, às suas pompas e às suas obras e reafirma
+a consagração ao serviço de Jesus Cristo.
+
+Localização: Almas > Datas especiais > Oração para o dia do aniversário.
+
+A edição original recomenda receber a Sagrada Comunhão neste dia. Essa indicação foi
+mantida como nota editorial. A referência bíblica a Oseias VII, 18 foi conservada
+como aparece na transcrição fornecida.
+
+Para atualizar o repositório GitHub Pages:
+1. Extraia o ZIP de atualização.
+2. Envie index.html, 404.html, boot-recovery.js, o novo bundle JavaScript e sw.js
+   diretamente para a raiz do repositório.
+3. Substitua os arquivos de mesmo nome e adicione o novo JavaScript.
+4. Faça Commit changes e aguarde a publicação.
+5. Abra https://dorotheamenegon.github.io/anjoconsolador/
+6. Aguarde o aviso "Pronto para usar offline".
+
+Não crie uma pasta assets. Não apague CSS, fontes, ícones, manifest.webmanifest ou pwa.js.

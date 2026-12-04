@@ -1,25 +1,23 @@
-ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÕES PARA CADA DIA DA SEMANA
+ANJO CONSOLADOR — ATUALIZAÇÃO: ORAÇÃO PARA O DIA DO ANIVERSÁRIO
 
-Esta atualização cria um botão exclusivo no painel Mês das Almas chamado
-"Orações para cada dia da semana". O botão abre somente estas sete orações:
-- Domingo — pelo sangue derramado no Horto
-- Segunda-feira — pela flagelação
-- Terça-feira — pela coroação de espinhos
-- Quarta-feira — pelo caminho da Cruz
-- Quinta-feira — pela instituição da Eucaristia
-- Sexta-feira — pela Paixão e pelas santas Chagas
-- Sábado — pelo lado de Cristo e por Maria
+Foi acrescentada uma oração para o dia do aniversário, com renovação das promessas
+feitas no Batismo. A oração recorda a graça do Batismo, reconhece a infidelidade às
+promessas, renuncia novamente a Satanás, às suas pompas e às suas obras e reafirma
+a consagração ao serviço de Jesus Cristo.
 
-As sete orações têm grupo próprio, separado das demais orações complementares.
-O botão "Orações complementares" permanece disponível.
+Localização: Almas > Datas especiais > Oração para o dia do aniversário.
 
-PARA ATUALIZAR O REPOSITÓRIO:
-1. Extraia o ZIP.
-2. Envie index.html, 404.html, boot-recovery.js,
-   index-oracoes-20261203-oracoes-semanais.js e sw.js para a raiz do repositório.
+A edição original recomenda receber a Sagrada Comunhão neste dia. Essa indicação foi
+mantida como nota editorial. A referência bíblica a Oseias VII, 18 foi conservada
+como aparece na transcrição fornecida.
+
+Para atualizar o repositório GitHub Pages:
+1. Extraia o ZIP de atualização.
+2. Envie index.html, 404.html, boot-recovery.js, o novo bundle JavaScript e sw.js
+   diretamente para a raiz do repositório.
 3. Substitua os arquivos de mesmo nome e adicione o novo JavaScript.
-4. Faça Commit changes.
+4. Faça Commit changes e aguarde a publicação.
 5. Abra https://dorotheamenegon.github.io/anjoconsolador/
+6. Aguarde o aviso "Pronto para usar offline".
 
-Não crie uma pasta assets. Não apague CSS, fontes, ícones, manifesto ou pwa.js.
-O cache offline foi atualizado para incluir o novo bundle.
+Não crie uma pasta assets. Não apague CSS, fontes, ícones, manifest.webmanifest ou pwa.js.

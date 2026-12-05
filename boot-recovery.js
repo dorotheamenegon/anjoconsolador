@@ -1,7 +1,7 @@
 const root = document.getElementById("root");
 const errorBox = document.getElementById("anjo-boot-error");
 const errorText = document.getElementById("anjo-boot-error-text");
-const marker = "anjo-consolador-recovery-20261204-v16";
+const marker = "anjo-consolador-recovery-20261204-v18";
 
 function showBootError(message) {
   if (errorBox) errorBox.hidden = false;
@@ -16,11 +16,23 @@ window.addEventListener("unhandledrejection", (event) => {
   showBootError([reason && reason.message ? reason.message : "Falha inesperada ao iniciar o aplicativo.", reason && reason.stack].filter(Boolean).join("\n\n"));
 });
 
+function appHasMounted() {
+  if (!root) return false;
+  // The static fallback is present before React starts. Once React takes over,
+  // it removes that fallback and renders the actual prayer/navigation UI.
+  if (root.querySelector("#anjo-boot-fallback")) return false;
+  const text = (root.innerText || root.textContent || "").trim();
+  const interactive = root.querySelector("button, nav, main, article, input, [role='tab']");
+  return text.length > 40 && !!interactive;
+}
+
 setTimeout(() => {
-  if (!root || !root.querySelector("header h1")) {
-    showBootError("O aplicativo não montou a tela. Use ‘Reiniciar aplicativo’ para limpar a versão antiga em cache e tentar novamente.");
+  // Do not require a particular header structure: detail/prayer screens can
+  // be fully rendered without a header h1 element.
+  if (!appHasMounted()) {
+    showBootError("O aplicativo não concluiu a inicialização. Verifique a conexão e use ‘Reiniciar aplicativo’ se a tela continuar vazia.");
   }
-}, 12000);
+}, 18000);
 
 async function clearStaleAppVersionOnce() {
   if (!navigator.onLine) return false;
@@ -61,7 +73,7 @@ async function boot() {
       location.reload();
       return;
     }
-    await import("./index-oracoes-20261204-gozos-sufragios-ite-ad-joseph.js");
+    await import("./index-oracoes-20261204-oracoes-selecao-organizada.js");
     await import("./pwa.js");
   } catch (error) {
     showBootError([error && error.message ? error.message : "Não foi possível carregar os arquivos do aplicativo.", error && error.stack].filter(Boolean).join("\n\n"));

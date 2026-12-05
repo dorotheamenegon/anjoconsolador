@@ -1,51 +1,44 @@
-ANJO CONSOLADOR — ORGANIZAÇÃO DA ABA ORAÇÕES
+ANJO CONSOLADOR — ORGANIZAÇÃO DAS ABAS ALMAS E SÃO JOSÉ
 
-A aba inferior "Orações", quando o livro "Almas" está selecionado, agora mostra somente
-as 97 orações e devoções escolhidas pela usuária, na ordem e nas categorias solicitadas.
+ABA SÃO JOSÉ
+A listagem foi restringida às 83 entradas escolhidas pela usuária. Permanecem:
+- O atalho "Continuar de onde parou" (comportamento geral do aplicativo).
+- A oração de aniversário/renovação das promessas do Batismo, acessível também em São José.
+- Orações para pedir, pedido de favor, orações diárias, Cordão, Novena breve e Novena das virtudes.
+- Tríduos, Septenário e sete domingos, devoções do dia 19, Trinta dias, Consagração da família.
+- Boa morte, preces particulares, Florilégio completo de 31 dias e oração final.
+- Consagração, Terço, Coroas, Coroa dos Santos Anjos, preparação para a boa morte.
+- Gozos (em categoria própria), Letrilha, Sufrágios e conclusão Ite ad Joseph.
 
-Categorias:
-- Terços
-- Santa Brígida
-- Súplicas
-- Hora da morte
-- São José
-- Breves
-- Cada dia da semana
-- Salmo e coroa
-- Ladainhas e súplicas
-- Orações por intenção
-- Meditadas
-- Ato heróico e jaculatórias
-- Manuscrito
-- Pai Nosso das almas
-- Vigílias e adoração
-- Coroas e sufrágios
-- Rosários
-- Cantos
-- Orações para se rezar em visita à sepultura de um falecido
-- Orações da manhã
-- Orações pela boa morte
-- Orações diante do crucifixo
-- Orações pela Igreja
-- Devoções marianas
-- Visitas e adoração
-- Escapulário
-- Sacerdotes
-- Datas especiais
+Excluídos da listagem de São José:
+- Oração para alcançar a virtude da pureza.
+- Súplica de São Francisco de Sales.
+- Pelos operários, pela conversão de um pecador, pela santificação, para evitar o pecado.
+- Oração de São Clemente.
+- Práticas particulares da manhã e da noite.
+- Novena em honra de São José de nove dias (orientações, ato de contrição, oração comum e dias 1 a 9).
+- Oração pela família.
 
-Os dois Terços breves aparecem identificados como "forma resumida" e "forma tradicional".
-A busca continua pesquisando apenas dentro da seleção mostrada.
+"Para pedir um favor" foi mantida. A Consagração da família foi mantida.
+Os Gozos foram preservados separadamente, pois tinham sido solicitados para manutenção
+na lista anterior, apesar da exclusão da novena de nove dias.
 
-Importante: os outros textos não foram apagados do aplicativo. Apenas deixaram de aparecer
-na listagem da aba Orações do livro Almas. Os livros próprios (Mês das Almas, São José,
-Nossa Senhora, Vias-Sacras, Terços e Coroas), os favoritos, a leitura e o acesso offline
-foram preservados.
+ABA ALMAS
+A seleção anterior foi mantida, com remoção dos nove registros da categoria Cantos.
+As demais orações da seleção de Almas permanecem.
 
-Para publicar:
+OUTRAS ABAS
+Mês das Almas, Terços/Rosários, Coroas/Coroinhas, Ofícios, Vias-Sacras, Santos,
+Espírito Santo, Nossa Senhora e Indulgências permanecem sem alterações.
+
+Os textos originais não foram apagados da base de dados: a alteração controla o que
+aparece nas listagens das abas Almas e São José. O conteúdo continua preservado.
+
+PUBLICAÇÃO
 1. Extraia o ZIP.
 2. Envie os arquivos para a raiz do repositório GitHub Pages.
 3. Substitua os arquivos de mesmo nome e adicione o novo bundle JavaScript.
 4. Faça Commit changes.
-5. Depois da publicação, abra o aplicativo e pressione Ctrl+Shift+R uma vez.
+5. Depois da publicação, abra o aplicativo e pressione Ctrl+Shift+R.
 
-Não crie uma pasta assets e não apague os arquivos de fontes, ícones ou CSS.
+Não crie uma pasta assets. Não apague os arquivos de fontes, ícones ou CSS.

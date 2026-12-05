@@ -1,44 +1,29 @@
-ANJO CONSOLADOR — ORGANIZAÇÃO DAS ABAS ALMAS E SÃO JOSÉ
+ANJO CONSOLADOR — LIMPEZA DA ABA INDULGÊNCIAS
 
-ABA SÃO JOSÉ
-A listagem foi restringida às 83 entradas escolhidas pela usuária. Permanecem:
-- O atalho "Continuar de onde parou" (comportamento geral do aplicativo).
-- A oração de aniversário/renovação das promessas do Batismo, acessível também em São José.
-- Orações para pedir, pedido de favor, orações diárias, Cordão, Novena breve e Novena das virtudes.
-- Tríduos, Septenário e sete domingos, devoções do dia 19, Trinta dias, Consagração da família.
-- Boa morte, preces particulares, Florilégio completo de 31 dias e oração final.
-- Consagração, Terço, Coroas, Coroa dos Santos Anjos, preparação para a boa morte.
-- Gozos (em categoria própria), Letrilha, Sufrágios e conclusão Ite ad Joseph.
+Foram ocultados da listagem da aba Indulgências os 27 itens solicitados:
+- Creio, Magnificat, Te Deum, Pela unidade e pelo Papa, Outras obras e Invocações.
+- Ó Deus verdadeiro, Alma de Cristo, Ó sagrado banquete, Tão sublime sacramento,
+  Comunhão espiritual, Eis-me aqui, ó bom Jesus, Ato de reparação e Consagração a Cristo Rei.
+- Atos de fé, esperança, caridade e contrição; Inspirai, ó Deus; Senhor Deus todo-poderoso;
+  Ação de graças; Sinal da cruz; Anjo do Senhor; Santo Anjo; Pela casa.
+- Como se ganha; Três concessões de cada dia; Quatro plenárias de cada dia;
+  Plenárias do ano; Na hora da morte.
 
-Excluídos da listagem de São José:
-- Oração para alcançar a virtude da pureza.
-- Súplica de São Francisco de Sales.
-- Pelos operários, pela conversão de um pecador, pela santificação, para evitar o pecado.
-- Oração de São Clemente.
-- Práticas particulares da manhã e da noite.
-- Novena em honra de São José de nove dias (orientações, ato de contrição, oração comum e dias 1 a 9).
-- Oração pela família.
+A alteração afeta somente a listagem da aba Indulgências. Os textos não foram apagados
+do registro geral do aplicativo, de modo que outras seções que utilizem conteúdos
+semelhantes permanecem intactas. Todas as demais entradas da aba Indulgências também
+foram preservadas.
 
-"Para pedir um favor" foi mantida. A Consagração da família foi mantida.
-Os Gozos foram preservados separadamente, pois tinham sido solicitados para manutenção
-na lista anterior, apesar da exclusão da novena de nove dias.
+O aplicativo mantém as seleções anteriores das abas Almas e São José e todas as demais
+abas, incluindo Mês das Almas, Terços, Coroas, Ofícios, Vias-Sacras, Santos, Espírito
+Santo, Nossa Senhora e as demais devoções.
 
-ABA ALMAS
-A seleção anterior foi mantida, com remoção dos nove registros da categoria Cantos.
-As demais orações da seleção de Almas permanecem.
-
-OUTRAS ABAS
-Mês das Almas, Terços/Rosários, Coroas/Coroinhas, Ofícios, Vias-Sacras, Santos,
-Espírito Santo, Nossa Senhora e Indulgências permanecem sem alterações.
-
-Os textos originais não foram apagados da base de dados: a alteração controla o que
-aparece nas listagens das abas Almas e São José. O conteúdo continua preservado.
-
-PUBLICAÇÃO
-1. Extraia o ZIP.
-2. Envie os arquivos para a raiz do repositório GitHub Pages.
-3. Substitua os arquivos de mesmo nome e adicione o novo bundle JavaScript.
+Para publicar:
+1. Extraia o ZIP de atualização.
+2. Envie index.html, 404.html, boot-recovery.js, o novo bundle JavaScript e sw.js
+   diretamente para a raiz do repositório.
+3. Substitua os arquivos de mesmo nome e adicione o novo bundle.
 4. Faça Commit changes.
-5. Depois da publicação, abra o aplicativo e pressione Ctrl+Shift+R.
+5. Após a publicação, pressione Ctrl+Shift+R para atualizar a página.
 
-Não crie uma pasta assets. Não apague os arquivos de fontes, ícones ou CSS.
+Não crie uma pasta assets e não apague CSS, fontes, ícones ou outros arquivos.

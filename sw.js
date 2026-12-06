@@ -1,15 +1,16 @@
 /* Service Worker do Anjo Consolador — cache completo e verificado */
 const CACHE_PREFIX = "anjo-consolador-";
-const CACHE = CACHE_PREFIX + "local-bootstrap-v24";
+const CACHE = CACHE_PREFIX + "20261206-devocionario-v2";
 const ASSETS = [
   "./",
   "./boot-recovery.js",
   "./desktop-layout.css",
+  "./enhancements.js",
   "./icone-180.png",
   "./icone-192.png",
   "./icone-512.png",
   "./index-BwNe4oSB.css",
-  "./index-oracoes-20261205-missa-defuntos.js",
+  "./index-oracoes-20261206-devocionario.js",
   "./index.html",
   "./literata-latin-400-italic-BxdXY0No.woff2",
   "./literata-latin-400-italic-xjtKbHx7.woff",
@@ -36,8 +37,7 @@ const ASSETS = [
   "./outfit-latin-ext-500-normal-zeox_O30.woff2",
   "./outfit-latin-ext-600-normal-B85nYjL1.woff2",
   "./outfit-latin-ext-600-normal-CWJcPgd7.woff",
-  "./pwa.js",
-  "./test-registry.cjs"
+  "./pwa.js"
 ];
 const OFFLINE_FALLBACK = new URL("index.html", self.registration.scope).href;
 self.addEventListener("install", (event) => { event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())); });

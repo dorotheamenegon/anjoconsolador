@@ -5,6 +5,7 @@
     offlineReady: false,
     offlineError: false,
     online: navigator.onLine,
+    localFile: location.protocol === "file:",
     isIOS: /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
       (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1),
     isAndroid: /Android/i.test(navigator.userAgent),
@@ -39,7 +40,9 @@
   function updateStatus() {
     if (!state.status) return;
     state.status.style.cssText = `display:inline-flex;align-items:center;gap:6px;color:${colors.muted};font:12px/1.4 Outfit,system-ui,sans-serif;`;
-    if (!state.online && state.offlineReady) {
+    if (state.localFile) {
+      state.status.textContent = "Versão local · use o site para instalar e preparar o modo offline";
+    } else if (!state.online && state.offlineReady) {
       state.status.textContent = "⌁  Sem internet · conteúdo disponível";
     } else if (!state.online) {
       state.status.textContent = "!  Conecte-se uma vez para preparar o uso offline";
@@ -172,7 +175,7 @@
     controls.id = "anjo-pwa-controls";
     controls.style.cssText = "display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;";
 
-    if (!state.installed) {
+    if (!state.installed && !state.localFile) {
       const button = make("button", "↓  Baixar aplicativo");
       button.type = "button";
       button.style.cssText = `display:inline-flex;min-height:42px;align-items:center;justify-content:center;gap:8px;padding:0 17px;border:1px solid ${colors.goldDim};border-radius:999px;background:${colors.surface};color:${colors.gold};font:500 13px Outfit,system-ui,sans-serif;cursor:pointer;`;
@@ -242,6 +245,7 @@
   }
 
   async function prepareOffline() {
+    if (state.localFile) return;
     if (!("serviceWorker" in navigator)) {
       throw new Error("Este navegador não oferece suporte ao modo offline." );
     }

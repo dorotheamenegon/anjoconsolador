@@ -1,9 +1,27 @@
-ANJO CONSOLADOR — ANTIGO E COMPLETO RESTAURADO
+ANJO CONSOLADOR — DEVOCIONÁRIO ATUALIZADO
 
-Extraia todos os arquivos deste ZIP para a mesma pasta e abra index.html.
-O modo de leitura antigo foi preservado e as oracoes restauradas permanecem no aplicativo.
+MELHORIAS DESTA VERSÃO
+- Mantém o modo tradicional de leitura por etapas como padrão.
+- Acrescenta a opção "Oração completa" para ler todo o texto de uma vez.
+- Guarda o modo escolhido e o ponto da oração em que o usuário parou.
+- Organiza as 13 seções existentes em cinco grupos temáticos de navegação, sem excluir nem renomear as seções originais.
+- Acrescenta exportação e restauração de favoritos, preferências e progresso em arquivo JSON.
+- Exibe referências bibliográficas quando a fonte está identificada no cadastro.
+- No modo local (file://), não tenta registrar Service Worker nem mostra erro de instalação; o PWA e o cache offline são preparados no GitHub Pages (HTTPS).
+- Remove da lista de cache um arquivo de testes que não é necessário para o aplicativo.
 
-A abertura local funciona por file://. Para instalar como aplicativo e preparar o cache offline do navegador, use a versao publicada em HTTPS no GitHub Pages.
+COMO USAR NO COMPUTADOR
+1. Extraia TODO o conteúdo do ZIP para uma única pasta.
+2. Não mova nem renomeie os arquivos individuais.
+3. Abra index.html.
 
-Para atualizar o GitHub, substitua os arquivos da raiz do repositorio pelos arquivos desta pasta.
-Consulte LEIA-ME-ATUALIZACAO.txt para as instrucoes completas.
+COMO ATUALIZAR O GITHUB PAGES
+1. Substitua os arquivos antigos pelos arquivos desta pasta, mantendo tudo na raiz do repositório.
+2. Aguarde a publicação do GitHub Pages e recarregue a página.
+3. Se um aparelho conservar a versão anterior, abra o site novamente com internet para atualizar o cache.
+
+CÓPIA DE SEGURANÇA
+Na aba Guardadas, use "Exportar meus dados" para salvar favoritos e preferências. Para recuperar, escolha "Restaurar uma cópia" e selecione o JSON previamente exportado.
+
+FONTES
+As referências são mostradas apenas quando o cadastro da oração permite identificar a obra. Quando a página específica não está disponível, isso é informado expressamente; nenhuma página é presumida.

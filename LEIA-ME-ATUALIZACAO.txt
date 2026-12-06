@@ -1,29 +1,24 @@
-ANJO CONSOLADOR — LIMPEZA DA ABA INDULGÊNCIAS
+ANJO CONSOLADOR — ANTIGO E COMPLETO RESTAURADO
 
-Foram ocultados da listagem da aba Indulgências os 27 itens solicitados:
-- Creio, Magnificat, Te Deum, Pela unidade e pelo Papa, Outras obras e Invocações.
-- Ó Deus verdadeiro, Alma de Cristo, Ó sagrado banquete, Tão sublime sacramento,
-  Comunhão espiritual, Eis-me aqui, ó bom Jesus, Ato de reparação e Consagração a Cristo Rei.
-- Atos de fé, esperança, caridade e contrição; Inspirai, ó Deus; Senhor Deus todo-poderoso;
-  Ação de graças; Sinal da cruz; Anjo do Senhor; Santo Anjo; Pela casa.
-- Como se ganha; Três concessões de cada dia; Quatro plenárias de cada dia;
-  Plenárias do ano; Na hora da morte.
+Esta versao preserva o modo antigo de leitura e reativa as oracoes e devoções restauradas.
 
-A alteração afeta somente a listagem da aba Indulgências. Os textos não foram apagados
-do registro geral do aplicativo, de modo que outras seções que utilizem conteúdos
-semelhantes permanecem intactas. Todas as demais entradas da aba Indulgências também
-foram preservadas.
+CORRECAO DE INICIALIZACAO:
+- O index.html agora carrega o aplicativo por scripts classicos, sem importacao de modulos.
+- Isso permite abrir o index.html diretamente no computador (file://), desde que todos os arquivos estejam juntos na mesma pasta.
+- A versao publicada no GitHub Pages continua podendo preparar o uso offline e oferecer instalacao como aplicativo.
+- O cache do Service Worker foi atualizado para que a versao publicada receba a correcao.
 
-O aplicativo mantém as seleções anteriores das abas Almas e São José e todas as demais
-abas, incluindo Mês das Almas, Terços, Coroas, Ofícios, Vias-Sacras, Santos, Espírito
-Santo, Nossa Senhora e as demais devoções.
+COMO USAR NO COMPUTADOR:
+1. Extraia TODO o conteudo deste ZIP para uma unica pasta.
+2. Nao mova nem renomeie os arquivos individuais.
+3. Abra o arquivo index.html.
 
-Para publicar:
-1. Extraia o ZIP de atualização.
-2. Envie index.html, 404.html, boot-recovery.js, o novo bundle JavaScript e sw.js
-   diretamente para a raiz do repositório.
-3. Substitua os arquivos de mesmo nome e adicione o novo bundle.
-4. Faça Commit changes.
-5. Após a publicação, pressione Ctrl+Shift+R para atualizar a página.
+COMO ATUALIZAR O GITHUB:
+1. Abra o repositorio do Anjo Consolador.
+2. Substitua os arquivos antigos pelos arquivos desta pasta, mantendo tudo na raiz do repositorio.
+3. Aguarde o GitHub Pages atualizar e recarregue a pagina.
+4. Se um dispositivo mantiver a versao antiga, feche o aplicativo instalado e abra a pagina publicada novamente com internet para atualizar o cache.
 
-Não crie uma pasta assets e não apague CSS, fontes, ícones ou outros arquivos.
+IMPORTANTE:
+- A leitura local pelo arquivo index.html funciona sem servidor.
+- A instalacao PWA e o cache offline do navegador exigem a versao publicada em HTTPS (GitHub Pages).

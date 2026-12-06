@@ -23,6 +23,40 @@
       #anjo-boot-error[hidden]{display:none}
       #anjo-boot-error button{margin-top:12px;border:1px solid #8c7340;border-radius:999px;padding:10px 16px;background:#c6a15a;color:#140e0c;font:500 14px Outfit,system-ui,sans-serif;cursor:pointer}
     </style>
+    <script>
+      (function () {
+        function showBootError(message) {
+          var box = document.getElementById("anjo-boot-error");
+          var text = document.getElementById("anjo-boot-error-text");
+          if (box) box.hidden = false;
+          if (text) {
+            text.textContent = message || "O conteúdo não conseguiu iniciar.";
+            text.style.whiteSpace = "pre-wrap";
+            text.style.overflowWrap = "anywhere";
+            text.style.maxHeight = "32vh";
+            text.style.overflow = "auto";
+          }
+        }
+        window.__anjoShowBootError = showBootError;
+        window.addEventListener("error", function (event) {
+          if (event && event.target && event.target !== window) {
+            showBootError("Não foi possível carregar um arquivo do aplicativo: " + (event.target.src || event.target.href || "recurso local") + ". Extraia novamente todos os arquivos do ZIP para a mesma pasta.");
+            return;
+          }
+          showBootError(event && event.message ? event.message : "Ocorreu um erro ao iniciar as orações.");
+        });
+        window.addEventListener("unhandledrejection", function (event) {
+          var reason = event && event.reason;
+          showBootError(reason && reason.message ? reason.message : "O aplicativo encontrou um erro inesperado ao iniciar.");
+        });
+        window.addEventListener("load", function () {
+          window.setTimeout(function () {
+            var fallback = document.getElementById("anjo-boot-fallback");
+            if (fallback) showBootError("O aplicativo não concluiu a inicialização. Confira se o ZIP foi extraído por completo e se todos os arquivos estão juntos na mesma pasta.");
+          }, 12000);
+        });
+      })();
+    </script>
   </head>
   <body style="margin:0;background:#140e0c">
     <div id="root">
@@ -30,9 +64,11 @@
     </div>
     <section id="anjo-boot-error" hidden role="alert">
       <strong>O Anjo Consolador não conseguiu iniciar.</strong>
-      <p id="anjo-boot-error-text">Verifique sua conexão e tente novamente.</p>
-      <button type="button" onclick="try{localStorage.removeItem('anjo-consolador-recovery-20261204-v20')}catch(e){};location.reload()">Reiniciar aplicativo</button>
+      <p id="anjo-boot-error-text">Confira se todos os arquivos foram extraídos na mesma pasta.</p>
+      <button type="button" onclick="location.reload()">Tentar novamente</button>
     </section>
-    <script type="module" src="./boot-recovery.js"></script>
+    <!-- Scripts classicos: permitem abrir o index.html diretamente de uma pasta (file://). -->
+    <script defer src="./index-oracoes-20261205-missa-defuntos.js" onerror="window.__anjoShowBootError && window.__anjoShowBootError('Não foi possível carregar o arquivo principal das orações. Extraia novamente o ZIP completo.')"></script>
+    <script defer src="./pwa.js" onerror="window.__anjoShowBootError && window.__anjoShowBootError('Não foi possível carregar os recursos de instalação e uso offline.')"></script>
   </body>
 </html>

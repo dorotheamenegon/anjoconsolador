@@ -1,6 +1,8 @@
 {
   "app": "Anjo Consolador",
-  "version": "2026-12-06-devocionario-v2",
+  "version": "2026-12-06-abas-individuais-v5",
+  "base": "Anjo-Consolador-Devocionario-Mesclado-v4.zip",
+  "change_summary": "Restaurada a navegacao por abas individuais horizontais; cabecalho compacto em telas pequenas; conteudo devocional preservado.",
   "files": [
     {
       "path": ".nojekyll",
@@ -14,28 +16,33 @@
     },
     {
       "path": "LEIA-ME-ATUALIZACAO.txt",
-      "bytes": 1720,
-      "sha256": "5b3d1968de302a1f80827b0f37c037c678f47827711b8cc169e1313021f71af6"
+      "bytes": 2386,
+      "sha256": "1e0c7dd43213eaa80d89c26b2a5f99f373ca052b8d289839b729d59f0f9c000b"
     },
     {
       "path": "LEIA-ME.txt",
-      "bytes": 1720,
-      "sha256": "5b3d1968de302a1f80827b0f37c037c678f47827711b8cc169e1313021f71af6"
+      "bytes": 2386,
+      "sha256": "1e0c7dd43213eaa80d89c26b2a5f99f373ca052b8d289839b729d59f0f9c000b"
     },
     {
-      "path": "boot-recovery.js",
-      "bytes": 3532,
-      "sha256": "55c0e8f7d8f4c03b61b1887fb47d55290a5b08f45bb4ebd165d862794fe563fe"
+      "path": "RELATORIO-DE-MESCLAGEM.txt",
+      "bytes": 1578,
+      "sha256": "23f1511a6f2c681f527dd4808b3bc326c702e317238c68b608008fba5fb867e8"
+    },
+    {
+      "path": "RELATORIO-DE-VERIFICACAO.txt",
+      "bytes": 1492,
+      "sha256": "f6420b4276804988c1f00f20beec5bd544d8692e3248f4b3a7661c6f93ed7e00"
     },
     {
       "path": "desktop-layout.css",
-      "bytes": 912,
-      "sha256": "00b83c39dae9782ac399f43ae102a6b13b5036176b0cf7df808a7c6259c20a4a"
+      "bytes": 3030,
+      "sha256": "b9f2fc73d028d8d6559bf0bde759659dff3ae9dadd1aa1c5231977a476b1a897"
     },
     {
       "path": "enhancements.js",
-      "bytes": 13238,
-      "sha256": "564023da6bdab55eedb88345fb28d08397e8d7d2bf5bd9a3933c759999ff954d"
+      "bytes": 10099,
+      "sha256": "f69c4d23dd6fabc29e0e3db75965d0d3a4b9ea66668a20c1d77d24f9bcafd3fa"
     },
     {
       "path": "icone-180.png",
@@ -199,8 +206,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 3518,
-      "sha256": "74f9ae857a1d1e5a088ca3f671ff4c385b56651a13aabf8eee71fbb62e4deaf5"
+      "bytes": 3498,
+      "sha256": "96b53c0e9b984fd5f63cc5bd946ed14326b72ec59bc39b2450c2c2b38c2766dc"
     }
   ]
 }

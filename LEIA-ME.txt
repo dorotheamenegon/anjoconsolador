@@ -1,27 +1,48 @@
-ANJO CONSOLADOR — DEVOCIONÁRIO ATUALIZADO
+ANJO CONSOLADOR — DEVOCIONARIO APRIMORADO (MESCLAGEM v4)
 
-MELHORIAS DESTA VERSÃO
-- Mantém o modo tradicional de leitura por etapas como padrão.
-- Acrescenta a opção "Oração completa" para ler todo o texto de uma vez.
-- Guarda o modo escolhido e o ponto da oração em que o usuário parou.
-- Organiza as 13 seções existentes em cinco grupos temáticos de navegação, sem excluir nem renomear as seções originais.
-- Acrescenta exportação e restauração de favoritos, preferências e progresso em arquivo JSON.
-- Exibe referências bibliográficas quando a fonte está identificada no cadastro.
-- No modo local (file://), não tenta registrar Service Worker nem mostra erro de instalação; o PWA e o cache offline são preparados no GitHub Pages (HTTPS).
-- Remove da lista de cache um arquivo de testes que não é necessário para o aplicativo.
+CONTEUDO
+- Acervo do arquivo ANJO CONSOLADOR ANTIGO E COMPLETO.zip comparado e preservado.
+- Nenhuma oracao foi duplicada: os titulos e textos da versao antiga ja estavam presentes no cadastro atual.
+- Mantidos os acrescimos posteriores: Missa de Defuntos (oracoes dos fieis), exercicio da Confraria do Preciosissimo Sangue e oracoes pelos moribundos.
+
+LEITURA
+- Modo tradicional por etapas como padrao.
+- Opcao de oracao completa para leitura continua.
+- Preferencia e ponto de leitura guardados no aparelho.
+
+ORGANIZACAO
+- Treze secoes originais preservadas.
+- Cinco grupos tematicos para facilitar a navegacao.
+- Nenhuma secao ou oracao foi removida nesta mesclagem.
+
+DADOS E BACKUP
+- Favoritos, preferencias, progresso e grupo tematico podem ser exportados e restaurados na aba Guardadas.
+- Guarde periodicamente o arquivo JSON exportado.
 
 COMO USAR NO COMPUTADOR
-1. Extraia TODO o conteúdo do ZIP para uma única pasta.
-2. Não mova nem renomeie os arquivos individuais.
+1. Extraia TODO o conteudo do ZIP para uma unica pasta.
+2. Nao mova nem renomeie os arquivos individuais.
 3. Abra index.html.
 
 COMO ATUALIZAR O GITHUB PAGES
-1. Substitua os arquivos antigos pelos arquivos desta pasta, mantendo tudo na raiz do repositório.
-2. Aguarde a publicação do GitHub Pages e recarregue a página.
-3. Se um aparelho conservar a versão anterior, abra o site novamente com internet para atualizar o cache.
+1. Substitua os arquivos antigos pelos arquivos desta pasta, mantendo tudo na raiz do repositorio.
+2. Aguarde a publicacao do GitHub Pages e recarregue a pagina.
+3. Se um aparelho conservar a versao anterior, abra o site novamente com internet para atualizar o cache.
 
-CÓPIA DE SEGURANÇA
-Na aba Guardadas, use "Exportar meus dados" para salvar favoritos e preferências. Para recuperar, escolha "Restaurar uma cópia" e selecione o JSON previamente exportado.
+OFFLINE E INSTALACAO
+- A abertura local de index.html permite consultar o conteudo sem internet.
+- A instalacao PWA e a preparacao automatica do cache offline dependem da versao publicada em HTTPS.
 
 FONTES
-As referências são mostradas apenas quando o cadastro da oração permite identificar a obra. Quando a página específica não está disponível, isso é informado expressamente; nenhuma página é presumida.
+As referencias aparecem quando o cadastro permite identificar a obra. Quando a pagina especifica nao esta disponivel, isso e informado; nenhuma pagina e presumida.
+
+Consulte RELATORIO-DE-MESCLAGEM.txt para o resultado da comparacao com o arquivo antigo.
+
+
+ATUALIZACAO v5 — ABAS INDIVIDUAIS E CABECALHO COMPACTO
+- Restaurada a navegacao horizontal original com todas as secoes individuais.
+- Ofício Josefino, Ofício da Imaculada, Ofício das Almas, Vias-Sacras e Indulgencias permanecem como abas proprias.
+- Removidos os cinco botoes de tema empilhados que ocupavam altura excessiva no celular.
+- Faixa de abas com rolagem horizontal por toque e foco automatico na aba selecionada.
+- Cabecalho, controles de instalacao e status offline compactados em telas pequenas.
+- Cache do Service Worker atualizado para a versao v5.

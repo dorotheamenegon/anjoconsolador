@@ -1,0 +1,23 @@
+ANJO CONSOLADOR — RELATORIO DE VERIFICACAO
+Versao: 2026-12-06-abas-individuais-v5
+
+VERIFICACOES ESTATICAS APROVADAS
+- ZIP extraido e estrutura interna integra.
+- Sintaxe dos arquivos JavaScript verificada com Node.js.
+- HTML aponta para arquivos locais existentes.
+- Referencias de fontes no CSS apontam para arquivos existentes.
+- Todos os recursos declarados no cache offline existem no pacote.
+- Manifesto PWA e JSON valido.
+- Icones PWA conferidos nas dimensoes 180x180, 192x192 e 512x512.
+- Cadastro principal de oracoes preservado sem alteracoes nesta versao: 207 identificadores unicos.
+- As treze secoes originais continuam no codigo; as cinco solicitadas aparecem como abas independentes.
+- Navegacao "Explorar por tema" removida; nao ha mais filtro que esconda abas por grupo.
+- CSS responsivo inclui faixa horizontal rolavel e cabecalho compacto para telas ate 767px.
+- Cache do Service Worker atualizado para 20261206-abas-individuais-v5.
+- Integridade CRC do ZIP sera conferida apos a compactacao.
+
+LIMITACAO DO TESTE VISUAL
+O Chromium headless deste ambiente nao concluiu a abertura local dentro do tempo limite. Por isso, nao afirmo que a sessao visual interativa foi aprovada aqui. Recomenda-se conferir no celular: rolagem horizontal das abas, selecao das cinco abas solicitadas e altura do cabecalho.
+
+OBSERVACAO SOBRE OFFLINE
+Abrir index.html diretamente permite testar a versao local. Instalacao PWA e cache offline dependem da versao publicada em HTTPS (GitHub Pages).

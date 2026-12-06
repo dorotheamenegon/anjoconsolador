@@ -1,9 +1,8 @@
 /* Service Worker do Anjo Consolador — cache completo e verificado */
 const CACHE_PREFIX = "anjo-consolador-";
-const CACHE = CACHE_PREFIX + "20261206-devocionario-v2";
+const CACHE = CACHE_PREFIX + "20261206-abas-individuais-v5";
 const ASSETS = [
   "./",
-  "./boot-recovery.js",
   "./desktop-layout.css",
   "./enhancements.js",
   "./icone-180.png",

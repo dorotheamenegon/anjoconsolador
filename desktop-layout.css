@@ -30,3 +30,80 @@
     max-width: 64rem;
   }
 }
+
+
+/* Navegacao compacta no celular: uma faixa horizontal, sem grupos empilhados. */
+@media (max-width: 767px) {
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) {
+    padding-top: max(0.5rem, env(safe-area-inset-top)) !important;
+    padding-bottom: 0.5rem !important;
+    padding-inline: 1rem !important;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) > p:first-child {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 1px !important;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) > h1 {
+    font-size: 1.55rem !important;
+    line-height: 1.15 !important;
+  }
+
+  #anjo-pwa-controls {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin-top: 7px !important;
+    min-width: 0;
+  }
+
+  #anjo-pwa-controls button {
+    flex: 0 0 auto;
+    min-height: 34px !important;
+    padding-inline: 10px !important;
+    font-size: 11px !important;
+    white-space: nowrap;
+  }
+
+  #anjo-pwa-controls [role="status"] {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) > div[class*="-mx-5"] {
+    margin-top: 8px !important;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) .overflow-x-auto {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    touch-action: pan-x;
+    padding: 0 16px 3px !important;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) .overflow-x-auto::-webkit-scrollbar {
+    display: none;
+  }
+
+  #root > div.mx-auto.min-h-dvh.max-w-lg > header:not(.sticky) .overflow-x-auto > button {
+    flex: 0 0 auto;
+    height: 38px !important;
+    min-height: 38px;
+    padding-inline: 12px !important;
+    font-size: 12px !important;
+    white-space: nowrap;
+    scroll-snap-align: center;
+  }
+}

@@ -1,0 +1,23 @@
+ANJO CONSOLADOR — RELATORIO DE MESCLAGEM E ATUALIZACAO
+Versao: 2026-12-06-abas-individuais-v5
+
+BASE PRESERVADA
+- Anjo-Consolador-Devocionario-Mesclado-v4.zip
+- Todo o conteudo de oracoes, os tres acrescimos posteriores e as funcionalidades existentes foram mantidos.
+
+ALTERACOES DESTA VERSAO
+- Removida a navegacao adicional "Explorar por tema" que empilhava cinco grupos no celular.
+- Restaurada a navegacao original por abas individuais em uma faixa horizontal com rolagem lateral.
+- Mantidas as treze secoes existentes, incluindo Ofício das Almas, Ofício da Imaculada, Ofício Josefino, Vias-Sacras e Indulgencias como abas independentes.
+- As abas continuam rolaveis por toque no celular; a aba ativa e centralizada automaticamente quando muda.
+- Cabecalho compacto em telas pequenas: titulo, controles de instalacao/status e faixa de abas ocupam menos altura.
+- Controles de instalacao e estado offline ficam em uma linha compacta, com truncamento seguro do texto longo.
+- Removido do backup o campo obsoleto de grupo tematico; favoritos, modo de leitura, tamanho de letra, ultima oracao, etapa e aba selecionada continuam nas preferencias exportadas.
+- Atualizado o identificador do cache offline para v5.
+
+CONTEUDO DEVOCIONAL
+- O arquivo principal de oracoes nao foi alterado nesta versao.
+- Os 207 identificadores unicos e os textos das oracoes foram preservados integralmente.
+
+OBSERVACAO
+A navegacao original ja possuia as treze secoes no cadastro; a camada de grupos tematicos estava ocultando parte delas. Esta versao volta a exibir cada secao como aba propria.

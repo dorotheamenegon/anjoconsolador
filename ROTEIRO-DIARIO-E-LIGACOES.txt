@@ -1,0 +1,26 @@
+ANJO CONSOLADOR — ROTEIRO DIARIO E ATALHOS
+
+Esta versao apresenta na pagina inicial um roteiro com:
+- Meditacao do Mes das Almas correspondente ao dia do mes (dias 1 a 30; no dia 31, usa a meditacao 30).
+- Terco correspondente ao dia da semana, conforme o esquema fixo solicitado:
+  - Segunda-feira: misterios gozosos.
+  - Terca-feira: misterios dolorosos.
+  - Quarta-feira: misterios gloriosos.
+  - Quinta-feira: misterios luminosos.
+  - Sexta-feira: misterios dolorosos.
+  - Sabado: misterios gozosos.
+  - Domingo: misterios gloriosos.
+- Oracao semanal pelas almas correspondente ao dia da semana.
+
+O esquema dos misterios e fixo: nao muda conforme o tempo liturgico.
+Quando uma oracao menciona explicitamente o De profundis, aparece um atalho para abrir essa oracao no acervo.
+
+Observacao: o roteiro diario e uma sugestao de navegacao e nao altera o conteudo original das devocoes.
+ATUALIZACAO v8 — DEVOCOES COMPLEMENTARES NO ROTEIRO DIARIO
+- Tercas e sextas-feiras: atalho para o Terco das Lagrimas de Sangue (cadastro existente: ns-lagrimas).
+- Quartas-feiras: atalho para o Oficio Josefino, abrindo Matinas e permitindo seguir pelas demais horas na aba propria.
+- Nenhum texto foi duplicado ou alterado.
+- Cache offline atualizado para v8.
+DEVocoes COMPLEMENTARES POR DIA
+- Tercas e sextas-feiras: Terco das Lagrimas de Sangue (cadastro existente: ns-lagrimas).
+- Quartas-feiras: Oficio Josefino, com abertura direta em Matinas; as demais horas e o Oferecimento continuam disponiveis na aba Oficio Josefino.

@@ -46,3 +46,17 @@ ATUALIZACAO v5 — ABAS INDIVIDUAIS E CABECALHO COMPACTO
 - Faixa de abas com rolagem horizontal por toque e foco automatico na aba selecionada.
 - Cabecalho, controles de instalacao e status offline compactados em telas pequenas.
 - Cache do Service Worker atualizado para a versao v5.
+
+
+ATUALIZACAO v7 — CALENDARIO FIXO DOS MISTERIOS DO TERCO
+- Segunda e sabado: gozosos.
+- Terca e sexta: dolorosos.
+- Quarta e domingo: gloriosos.
+- Quinta: luminosos.
+- Removida a alternancia sazonal do domingo; o roteiro segue sempre o esquema semanal acima.
+- Cache do Service Worker atualizado para v7.
+ATUALIZACAO v8 — DEVOCOES COMPLEMENTARES NO ROTEIRO DIARIO
+- Tercas e sextas-feiras: atalho para o Terco das Lagrimas de Sangue (cadastro existente: ns-lagrimas).
+- Quartas-feiras: atalho para o Oficio Josefino, abrindo Matinas e permitindo seguir pelas demais horas na aba propria.
+- Nenhum texto foi duplicado ou alterado.
+- Cache offline atualizado para v8.

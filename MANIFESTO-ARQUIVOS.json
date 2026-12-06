@@ -1,213 +1,48 @@
 {
   "app": "Anjo Consolador",
-  "version": "2026-12-06-abas-individuais-v5",
-  "base": "Anjo-Consolador-Devocionario-Mesclado-v4.zip",
-  "change_summary": "Restaurada a navegacao por abas individuais horizontais; cabecalho compacto em telas pequenas; conteudo devocional preservado.",
-  "files": [
-    {
-      "path": ".nojekyll",
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "404.html",
-      "bytes": 4943,
-      "sha256": "5b994ad5f10e8a3d0f6612c5e42cdf7577d7262e4ee44a9e16e41648e27467f0"
-    },
-    {
-      "path": "LEIA-ME-ATUALIZACAO.txt",
-      "bytes": 2386,
-      "sha256": "1e0c7dd43213eaa80d89c26b2a5f99f373ca052b8d289839b729d59f0f9c000b"
-    },
-    {
-      "path": "LEIA-ME.txt",
-      "bytes": 2386,
-      "sha256": "1e0c7dd43213eaa80d89c26b2a5f99f373ca052b8d289839b729d59f0f9c000b"
-    },
-    {
-      "path": "RELATORIO-DE-MESCLAGEM.txt",
-      "bytes": 1578,
-      "sha256": "23f1511a6f2c681f527dd4808b3bc326c702e317238c68b608008fba5fb867e8"
-    },
-    {
-      "path": "RELATORIO-DE-VERIFICACAO.txt",
-      "bytes": 1492,
-      "sha256": "f6420b4276804988c1f00f20beec5bd544d8692e3248f4b3a7661c6f93ed7e00"
-    },
-    {
-      "path": "desktop-layout.css",
-      "bytes": 3030,
-      "sha256": "b9f2fc73d028d8d6559bf0bde759659dff3ae9dadd1aa1c5231977a476b1a897"
-    },
-    {
-      "path": "enhancements.js",
-      "bytes": 10099,
-      "sha256": "f69c4d23dd6fabc29e0e3db75965d0d3a4b9ea66668a20c1d77d24f9bcafd3fa"
-    },
-    {
-      "path": "icone-180.png",
-      "bytes": 26089,
-      "sha256": "646fe50b71727aa7a2513389fedc4cc87a54b695aea93f283b3fa11a9001d902"
-    },
-    {
-      "path": "icone-192.png",
-      "bytes": 28923,
-      "sha256": "c624c2b407acbf913e76c74c90ab355db39262b761f4fa84bb90aad2a81c2c2b"
-    },
-    {
-      "path": "icone-512.png",
-      "bytes": 150289,
-      "sha256": "5eb536a68bb3afe411a85b3bdaa0226d8e5db465a4dca0d90e2a71ed0e81e3f6"
-    },
-    {
-      "path": "index-BwNe4oSB.css",
-      "bytes": 18768,
-      "sha256": "c217bd698541b19c9f9bff28aa00b29647d7491c4b618f0ae95e0d9fb5f103d4"
-    },
-    {
-      "path": "index-oracoes-20261206-devocionario.js",
-      "bytes": 1327555,
-      "sha256": "1e40fc7e2d5db72d00934691851c10c6a18ec73348d6e7c7395e8cf024348f84"
-    },
-    {
-      "path": "index.html",
-      "bytes": 4943,
-      "sha256": "5b994ad5f10e8a3d0f6612c5e42cdf7577d7262e4ee44a9e16e41648e27467f0"
-    },
-    {
-      "path": "literata-latin-400-italic-BxdXY0No.woff2",
-      "bytes": 21148,
-      "sha256": "1e98bfbbb4eb8177b9c21b3fd526e1118c4835d21ff870c0d1c25b1ef4409fba"
-    },
-    {
-      "path": "literata-latin-400-italic-xjtKbHx7.woff",
-      "bytes": 25932,
-      "sha256": "55b46dee03f7c6c2447a25d6069d7db31a805b23513870a224f4fb8978bd216e"
-    },
-    {
-      "path": "literata-latin-400-normal-CLtNJ872.woff2",
-      "bytes": 20420,
-      "sha256": "a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18"
-    },
-    {
-      "path": "literata-latin-400-normal-CUhpYSl8.woff",
-      "bytes": 25100,
-      "sha256": "8e4abe8bdb3ab4fa669a97067200a01111ab8b62abfd9fc05a53e16dfd37ba0f"
-    },
-    {
-      "path": "literata-latin-600-normal-A9sHopYh.woff2",
-      "bytes": 21860,
-      "sha256": "99284fd89c86b8c58e921f42e05a42dae1add53e797b80d82165778b932bf924"
-    },
-    {
-      "path": "literata-latin-600-normal-BFEFPlMO.woff",
-      "bytes": 26540,
-      "sha256": "8c03a2e12208a8060f5d1513752e280657293fcaa28322b76bbcf70d3607cb4c"
-    },
-    {
-      "path": "literata-latin-ext-400-italic-B1grLKeg.woff",
-      "bytes": 22092,
-      "sha256": "8b038ee8d453140743f276f96e478bfd6292c106b001e1614725fc440e296fb3"
-    },
-    {
-      "path": "literata-latin-ext-400-italic-DDtG17VM.woff2",
-      "bytes": 17576,
-      "sha256": "3c5b9d0314198a54521c8ad5e418f608d6b1ed20d576f93bcbb7a498889b0083"
-    },
-    {
-      "path": "literata-latin-ext-400-normal-Cs2-p-8d.woff",
-      "bytes": 22356,
-      "sha256": "a001f5c81fe72e4e05ca781783bc6dbe8669fe1d099d98d503dca4c451cb9dff"
-    },
-    {
-      "path": "literata-latin-ext-400-normal-D5BsCrMl.woff2",
-      "bytes": 17616,
-      "sha256": "726e1239ef9ece4c26f06475f1d35419932e8b0ce0084451110a739dd36c7a14"
-    },
-    {
-      "path": "literata-latin-ext-600-normal-DYcsrkT4.woff",
-      "bytes": 22980,
-      "sha256": "9a28e8ccc67f6e7631a81b66b7fba8e0fec00f59a036439d1310c8cf691d90a9"
-    },
-    {
-      "path": "literata-latin-ext-600-normal-iLkdh2tW.woff2",
-      "bytes": 18260,
-      "sha256": "8f67d8ebdfa30295bde19ae79833e600b981a455a2be5a7ad55b2d1298ec3806"
-    },
-    {
-      "path": "manifest.webmanifest",
-      "bytes": 659,
-      "sha256": "bf81f9ed711e13f9129b4a08ebc9c3ac5a1632c76be362e6dd30a87512a2788a"
-    },
-    {
-      "path": "outfit-latin-400-normal-BGsTXAXT.woff2",
-      "bytes": 14032,
-      "sha256": "71f028fd2349990b3f8aa643abe767e82e0f596be407ae66f0004ff164121bdb"
-    },
-    {
-      "path": "outfit-latin-400-normal-DMwTpYkH.woff",
-      "bytes": 18232,
-      "sha256": "f329dc36d2d9285431fb8322f5e951def9cac4a42c1cada679747f7c64b04916"
-    },
-    {
-      "path": "outfit-latin-500-normal-ClnHRwRh.woff",
-      "bytes": 17688,
-      "sha256": "40083be5d9c1935c562bfe9be662d5a2798910deee9e8049509142549a995626"
-    },
-    {
-      "path": "outfit-latin-500-normal-DKnIMDSk.woff2",
-      "bytes": 13528,
-      "sha256": "fc9bff941def6d924a71632bd8a93190528872eae6414844f3c367ff948d92fd"
-    },
-    {
-      "path": "outfit-latin-600-normal-B7SfZ07L.woff2",
-      "bytes": 14140,
-      "sha256": "8cfe15c2c6de6ef8efff3eedbd52a383ac9ef23d6c23f6cd9f9b838f5f37dc36"
-    },
-    {
-      "path": "outfit-latin-600-normal-BEfTtDA7.woff",
-      "bytes": 18412,
-      "sha256": "3d1cd1b42cb525acde934764b2adec41dddf7932e1a965392d285efd56f2c148"
-    },
-    {
-      "path": "outfit-latin-ext-400-normal-5tcqmc2S.woff2",
-      "bytes": 6380,
-      "sha256": "e279fd5005b5936e4f4d20fd21e1fdd6a35d724ff576623d31e7c425c356b7ac"
-    },
-    {
-      "path": "outfit-latin-ext-400-normal-DHm7mdGe.woff",
-      "bytes": 8640,
-      "sha256": "a6697dab76ab8386fc4244f9f6d3ed8639fce59e3be228c146d6c4586c835022"
-    },
-    {
-      "path": "outfit-latin-ext-500-normal-DrCvqoFD.woff",
-      "bytes": 8492,
-      "sha256": "0bee549f28f292ac938f04ff97b235dc9fa0b42fbbd8b53a279355da59443cd2"
-    },
-    {
-      "path": "outfit-latin-ext-500-normal-zeox_O30.woff2",
-      "bytes": 6244,
-      "sha256": "89894a600bea0ec4724988d191ea32a0353bb1c9c130cbdf346654d356b1ba84"
-    },
-    {
-      "path": "outfit-latin-ext-600-normal-B85nYjL1.woff2",
-      "bytes": 6528,
-      "sha256": "a049363d2c3565ef5ea79725c71d23030c91f679cc7a0cf45e9726375bd58e7c"
-    },
-    {
-      "path": "outfit-latin-ext-600-normal-CWJcPgd7.woff",
-      "bytes": 8752,
-      "sha256": "a0c20185e588d3dd8f6d5557c3499a0e3c95f463a555ebe1bf7e233263972749"
-    },
-    {
-      "path": "pwa.js",
-      "bytes": 12600,
-      "sha256": "9c18fd42e6ae7db0648da1cd8daed9710bf1ee02bef6ae0c2c903af7ef657b6a"
-    },
-    {
-      "path": "sw.js",
-      "bytes": 3498,
-      "sha256": "96b53c0e9b984fd5f63cc5bd946ed14326b72ec59bc39b2450c2c2b38c2766dc"
-    }
-  ]
+  "version": "v8-devocoes-complementares-semanais",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "5b994ad5f10e8a3d0f6612c5e42cdf7577d7262e4ee44a9e16e41648e27467f0",
+    "LEIA-ME-ATUALIZACAO.txt": "d992912555b9bf3e265a8f4b4dc9058dc2e196ef50f9233ea66fa4ece6ffeb3a",
+    "LEIA-ME.txt": "d992912555b9bf3e265a8f4b4dc9058dc2e196ef50f9233ea66fa4ece6ffeb3a",
+    "RELATORIO-DE-MESCLAGEM.txt": "1770ccc9363c97b509419532895a6315adb65b3bc4c9576650ccb43c2a60a460",
+    "RELATORIO-DE-VERIFICACAO.txt": "49750feda74d9adbaf5fd09f4f9f06b51c0232d8c3c33ee760ba715a0a89e458",
+    "ROTEIRO-DIARIO-E-LIGACOES.txt": "46ae9cc110f6b1254966383fb0f9848af2b92835fdb1c6e878f1fcee9d53161f",
+    "desktop-layout.css": "b9f2fc73d028d8d6559bf0bde759659dff3ae9dadd1aa1c5231977a476b1a897",
+    "enhancements.js": "4c2785cffa322b818bd0a8f338d2d0e9dde4edc78efeb71e4fdccb88a896e277",
+    "icone-180.png": "646fe50b71727aa7a2513389fedc4cc87a54b695aea93f283b3fa11a9001d902",
+    "icone-192.png": "c624c2b407acbf913e76c74c90ab355db39262b761f4fa84bb90aad2a81c2c2b",
+    "icone-512.png": "5eb536a68bb3afe411a85b3bdaa0226d8e5db465a4dca0d90e2a71ed0e81e3f6",
+    "index-BwNe4oSB.css": "c217bd698541b19c9f9bff28aa00b29647d7491c4b618f0ae95e0d9fb5f103d4",
+    "index-oracoes-20261206-devocionario.js": "1e40fc7e2d5db72d00934691851c10c6a18ec73348d6e7c7395e8cf024348f84",
+    "index.html": "5b994ad5f10e8a3d0f6612c5e42cdf7577d7262e4ee44a9e16e41648e27467f0",
+    "literata-latin-400-italic-BxdXY0No.woff2": "1e98bfbbb4eb8177b9c21b3fd526e1118c4835d21ff870c0d1c25b1ef4409fba",
+    "literata-latin-400-italic-xjtKbHx7.woff": "55b46dee03f7c6c2447a25d6069d7db31a805b23513870a224f4fb8978bd216e",
+    "literata-latin-400-normal-CLtNJ872.woff2": "a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18",
+    "literata-latin-400-normal-CUhpYSl8.woff": "8e4abe8bdb3ab4fa669a97067200a01111ab8b62abfd9fc05a53e16dfd37ba0f",
+    "literata-latin-600-normal-A9sHopYh.woff2": "99284fd89c86b8c58e921f42e05a42dae1add53e797b80d82165778b932bf924",
+    "literata-latin-600-normal-BFEFPlMO.woff": "8c03a2e12208a8060f5d1513752e280657293fcaa28322b76bbcf70d3607cb4c",
+    "literata-latin-ext-400-italic-B1grLKeg.woff": "8b038ee8d453140743f276f96e478bfd6292c106b001e1614725fc440e296fb3",
+    "literata-latin-ext-400-italic-DDtG17VM.woff2": "3c5b9d0314198a54521c8ad5e418f608d6b1ed20d576f93bcbb7a498889b0083",
+    "literata-latin-ext-400-normal-Cs2-p-8d.woff": "a001f5c81fe72e4e05ca781783bc6dbe8669fe1d099d98d503dca4c451cb9dff",
+    "literata-latin-ext-400-normal-D5BsCrMl.woff2": "726e1239ef9ece4c26f06475f1d35419932e8b0ce0084451110a739dd36c7a14",
+    "literata-latin-ext-600-normal-DYcsrkT4.woff": "9a28e8ccc67f6e7631a81b66b7fba8e0fec00f59a036439d1310c8cf691d90a9",
+    "literata-latin-ext-600-normal-iLkdh2tW.woff2": "8f67d8ebdfa30295bde19ae79833e600b981a455a2be5a7ad55b2d1298ec3806",
+    "manifest.webmanifest": "bf81f9ed711e13f9129b4a08ebc9c3ac5a1632c76be362e6dd30a87512a2788a",
+    "outfit-latin-400-normal-BGsTXAXT.woff2": "71f028fd2349990b3f8aa643abe767e82e0f596be407ae66f0004ff164121bdb",
+    "outfit-latin-400-normal-DMwTpYkH.woff": "f329dc36d2d9285431fb8322f5e951def9cac4a42c1cada679747f7c64b04916",
+    "outfit-latin-500-normal-ClnHRwRh.woff": "40083be5d9c1935c562bfe9be662d5a2798910deee9e8049509142549a995626",
+    "outfit-latin-500-normal-DKnIMDSk.woff2": "fc9bff941def6d924a71632bd8a93190528872eae6414844f3c367ff948d92fd",
+    "outfit-latin-600-normal-B7SfZ07L.woff2": "8cfe15c2c6de6ef8efff3eedbd52a383ac9ef23d6c23f6cd9f9b838f5f37dc36",
+    "outfit-latin-600-normal-BEfTtDA7.woff": "3d1cd1b42cb525acde934764b2adec41dddf7932e1a965392d285efd56f2c148",
+    "outfit-latin-ext-400-normal-5tcqmc2S.woff2": "e279fd5005b5936e4f4d20fd21e1fdd6a35d724ff576623d31e7c425c356b7ac",
+    "outfit-latin-ext-400-normal-DHm7mdGe.woff": "a6697dab76ab8386fc4244f9f6d3ed8639fce59e3be228c146d6c4586c835022",
+    "outfit-latin-ext-500-normal-DrCvqoFD.woff": "0bee549f28f292ac938f04ff97b235dc9fa0b42fbbd8b53a279355da59443cd2",
+    "outfit-latin-ext-500-normal-zeox_O30.woff2": "89894a600bea0ec4724988d191ea32a0353bb1c9c130cbdf346654d356b1ba84",
+    "outfit-latin-ext-600-normal-B85nYjL1.woff2": "a049363d2c3565ef5ea79725c71d23030c91f679cc7a0cf45e9726375bd58e7c",
+    "outfit-latin-ext-600-normal-CWJcPgd7.woff": "a0c20185e588d3dd8f6d5557c3499a0e3c95f463a555ebe1bf7e233263972749",
+    "pwa.js": "9c18fd42e6ae7db0648da1cd8daed9710bf1ee02bef6ae0c2c903af7ef657b6a",
+    "sw.js": "7b9c58f5bedaf55a4c647c5cfb2de226b4356756bda11460f85f10e7fc8d6692"
+  }
 }

@@ -181,11 +181,156 @@
     article.append(note);
   }
 
+
+  const weekdayNames = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+  const weeklyPrayerIds = ["mes-semana-domingo", "mes-semana-segunda", "mes-semana-terca", "mes-semana-quarta", "mes-semana-quinta", "mes-semana-sexta", "mes-semana-sabado"];
+  const weeklyPrayerTitles = ["Domingo — pelo sangue derramado no Horto", "Segunda-feira — pela flagelação", "Terça-feira — pela coroação de espinhos", "Quarta-feira — pelo caminho da Cruz", "Quinta-feira — pela instituição da Eucaristia", "Sexta-feira — pela Paixão e pelas santas Chagas", "Sábado — pelo lado de Cristo e por Maria"];
+  const rosaryByWeekday = [
+    ["terc-rosario-gloriosos", "Terço dos mistérios gloriosos"],
+    ["terc-rosario-gozosos", "Terço dos mistérios gozosos"],
+    ["terc-rosario-dolorosos", "Terço dos mistérios dolorosos"],
+    ["terc-rosario-gloriosos", "Terço dos mistérios gloriosos"],
+    ["terc-rosario-luminosos", "Terço dos mistérios luminosos"],
+    ["terc-rosario-dolorosos", "Terço dos mistérios dolorosos"],
+    ["terc-rosario-gozosos", "Terço dos mistérios gozosos"],
+  ];
+
+  function clickPrayerById(id, preferredTab) {
+    const buttons = [...ROOT.querySelectorAll("button")];
+    const direct = buttons.find((b) => b.dataset.prayerId === id || b.getAttribute("data-id") === id);
+    if (direct) { direct.click(); return true; }
+    const title = id === "mes-profundis" ? "De profundis" : id === "mes-nov-d" ? "" : "";
+    if (preferredTab) {
+      const tab = buttons.find((b) => b.textContent.trim() === preferredTab);
+      if (tab) tab.click();
+    }
+    const tryFind = () => {
+      const target = [...ROOT.querySelectorAll("button")].find((b) => {
+        const txt = b.textContent.trim().toLocaleLowerCase("pt-BR");
+        return title && txt === title.toLocaleLowerCase("pt-BR");
+      });
+      if (target) target.click();
+    };
+    window.setTimeout(tryFind, 80);
+    window.setTimeout(tryFind, 350);
+    return false;
+  }
+
+  function makeHomeDashboard() {
+    if (!ROOT) return;
+    const homeSelected = [...ROOT.querySelectorAll("nav button")].some((b) => b.textContent.trim() === "Hoje" && (b.className.includes("text-gold") || b.getAttribute("aria-current") === "page"));
+    if (!homeSelected) return;
+    const main = ROOT.querySelector("div.mx-auto.min-h-dvh.max-w-lg");
+    if (!main || main.querySelector("#anjo-daily-devotions")) return;
+    const content = [...main.children].find((node) => node.classList && node.classList.contains("px-5") && node.classList.contains("pb-28"));
+    if (!content) return;
+    const now = new Date();
+    const day = now.getDate();
+    const weekday = now.getDay();
+    const meditationDay = Math.min(day, 30);
+    const meditationId = `mes-nov-d${String(meditationDay).padStart(2, "0")}`;
+    const rosary = rosaryByWeekday[weekday];
+    const weeklyId = weeklyPrayerIds[weekday];
+    const panel = el("section");
+    panel.id = "anjo-daily-devotions";
+    panel.style.cssText = `margin:0 0 22px;padding:16px;border:1px solid ${colors.line};border-radius:18px;background:${colors.surface};color:${colors.fg};`;
+    const heading = el("p", "ROTEIRO DE ORAÇÃO DE HOJE");
+    heading.style.cssText = `margin:0 0 12px;color:${colors.gold};font:500 10px/1.4 Outfit,system-ui,sans-serif;letter-spacing:.16em;`;
+    panel.append(heading);
+    const cards = [
+      { label: "MEDITAÇÃO DO MÊS DAS ALMAS", title: `Meditação do dia ${String(meditationDay).padStart(2, "0")}`, id: meditationId, tab: "Mês das Almas", note: "Meditação correspondente ao dia do mês." },
+      { label: "TERÇO DO DIA", title: rosary[1], id: rosary[0], tab: "Terços", note: `Hoje é ${weekdayNames[weekday]}.` },
+      { label: "ORAÇÃO DA SEMANA PELAS ALMAS", title: weeklyPrayerTitles[weekday], id: weeklyId, tab: "Mês das Almas", note: "Oração semanal tradicional pelas almas do Purgatório." },
+    ];
+
+    // Devoções complementares fixas solicitadas para o roteiro semanal.
+    if (weekday === 2 || weekday === 5) {
+      cards.push({
+        label: "TERÇO COMPLEMENTAR",
+        title: "Lágrimas de sangue",
+        id: "ns-lagrimas",
+        tab: "Terços",
+        note: "Devoção às terças e sextas-feiras.",
+      });
+    }
+    if (weekday === 3) {
+      cards.push({
+        label: "OFÍCIO DO DIA",
+        title: "Ofício Josefino",
+        targetTitle: "Matinas",
+        id: "josefino-matinas",
+        tab: "Ofício Josefino",
+        note: "Comece o Ofício Josefino por Matinas; as demais horas ficam na mesma aba.",
+      });
+    }
+    for (const item of cards) {
+      const card = el("button");
+      card.type = "button";
+      card.style.cssText = `display:block;width:100%;margin:0 0 9px;padding:13px 14px;text-align:left;border:1px solid ${colors.line};border-radius:14px;background:${colors.bg};color:${colors.fg};cursor:pointer;`;
+      const label = el("span", item.label);
+      label.style.cssText = `display:block;margin-bottom:5px;color:${colors.gold};font:500 9px/1.4 Outfit,system-ui,sans-serif;letter-spacing:.12em;`;
+      const title = el("span", item.title);
+      title.style.cssText = "display:block;font:400 18px/1.3 Literata,Georgia,serif;";
+      const note = el("span", item.note);
+      note.style.cssText = `display:block;margin-top:4px;color:${colors.muted};font:12px/1.4 Outfit,system-ui,sans-serif;`;
+      card.append(label, title, note);
+      card.addEventListener("click", () => {
+        const navButton = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim() === item.tab);
+        if (navButton) navButton.click();
+        const find = () => {
+          const targetTitle = item.targetTitle || item.title;
+          const target = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim() === targetTitle || b.textContent.trim().startsWith(targetTitle) || (item.id.startsWith("mes-nov-d") && b.textContent.trim().startsWith(`Dia ${String(meditationDay).padStart(2, "0")}`)));
+          if (target) target.click();
+          else {
+            const idTarget = [...ROOT.querySelectorAll("button")].find((b) => (b.dataset.id || b.dataset.prayerId) === item.id);
+            if (idTarget) idTarget.click();
+          }
+        };
+        window.setTimeout(find, 100);
+        window.setTimeout(find, 450);
+      });
+      panel.append(card);
+    }
+    const caption = el("p", "O roteiro muda automaticamente conforme o dia da semana e a data do mês.");
+    caption.style.cssText = `margin:4px 0 0;color:${colors.muted};font:11px/1.45 Outfit,system-ui,sans-serif;`;
+    panel.append(caption);
+    content.prepend(panel);
+  }
+
+  function mountPrayerCrossLinks() {
+    const article = ROOT && ROOT.querySelector("article[data-prayer-id]");
+    if (!article) return;
+    const refs = [
+      { re: /de profundis/i, title: "De profundis", tab: "Mês das Almas" },
+    ];
+    for (const block of [...article.querySelectorAll("p,li")]) {
+      if (block.dataset.anjoLinksDone) continue;
+      const textValue = block.textContent || "";
+      const ref = refs.find((x) => x.re.test(textValue));
+      if (!ref) continue;
+      block.dataset.anjoLinksDone = "1";
+      const link = el("button", `Abrir ${ref.title} →`);
+      link.type = "button";
+      link.style.cssText = `display:inline-block;margin:7px 0 0 5px;padding:5px 10px;border:1px solid ${colors.gold};border-radius:999px;background:${colors.surface2};color:${colors.gold};font:500 11px Outfit,system-ui,sans-serif;cursor:pointer;`;
+      link.addEventListener("click", () => {
+        const navButton = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim() === ref.tab);
+        if (navButton) navButton.click();
+        window.setTimeout(() => {
+          const target = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim().toLocaleLowerCase("pt-BR") === ref.title.toLocaleLowerCase("pt-BR"));
+          if (target) target.click();
+        }, 180);
+      });
+      block.append(link);
+    }
+  }
+
   function enhance() {
     if (!ROOT) return;
     restoreIndividualTabs();
     mountBackup();
     mountSourceNote();
+    makeHomeDashboard();
+    mountPrayerCrossLinks();
   }
 
   if (ROOT) {

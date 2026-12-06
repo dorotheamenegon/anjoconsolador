@@ -21,3 +21,9 @@ CONTEUDO DEVOCIONAL
 
 OBSERVACAO
 A navegacao original ja possuia as treze secoes no cadastro; a camada de grupos tematicos estava ocultando parte delas. Esta versao volta a exibir cada secao como aba propria.
+
+
+ATUALIZACAO v7 — CORRECAO DO TERCO DO DIA
+- Corrigido o esquema semanal conforme solicitado: segunda/sabado gozosos; terca/sexta dolorosos; quarta/domingo gloriosos; quinta luminosos.
+- Removida a regra sazonal que substituia os misterios do domingo conforme Advento/Quaresma/Tempo Pascal.
+- Nenhum texto de oracao, titulo, identificador ou aba foi alterado nesta correcao.

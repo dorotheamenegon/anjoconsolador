@@ -1,0 +1,19 @@
+RELATÓRIO DE ATUALIZAÇÃO — ANJO CONSOLADOR V16
+
+Base: versão v15 — Maná ou alimento da alma devota.
+Nova inclusão: Hora da Graça Universal — Nossa Senhora Rosa Mística.
+
+- Adicionada uma ficha nativa na seção Nossa Senhora.
+- Transcrita a oração conforme a imagem enviada.
+- Incluídas as instruções: 7 Ave-Marias pelas sete dores do Coração Imaculado de Maria; 3 Glórias ao Pai em honra da Santíssima Trindade; leitura do Salmo 50 (Miserere).
+- Acrescentado atalho interno para a oração existente “Tende piedade”, que contém o Salmo 50.
+- Registrada a indicação da imagem: 8 de dezembro, das 12h às 13h.
+- Incluída nota editorial: a imagem não fornece documentação eclesiástica ou referência verificável para as promessas; a ficha apresenta o conteúdo como devoção privada divulgada, sem afirmar aparição ou aprovação oficial.
+- Nenhuma oração anterior foi removida ou duplicada.
+- Cache offline atualizado para v16.
+
+VALIDAÇÃO
+- Sintaxe JavaScript verificada.
+- Identificador único conferido.
+- Atalho interno ao Salmo 50 conferido no catálogo.
+- Integridade do ZIP e manifesto conferidos.

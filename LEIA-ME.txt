@@ -34,3 +34,9 @@ OFFLINE E INSTALAÇÃO
 - A abertura local de index.html permite consultar as orações sem internet.
 - O PDF original está no pacote; na versão PWA, o fac-símile é armazenado no cache quando aberto pela primeira vez com conexão.
 - A instalação PWA e a preparação automática do cache offline dependem da versão publicada em HTTPS.
+
+
+ATUALIZAÇÃO V16 — 08/12/2026
+- Nova oração: Hora da Graça Universal — Nossa Senhora Rosa Mística, na seção Nossa Senhora.
+- Inclui 7 Ave-Marias, 3 Glórias ao Pai e atalho para o Salmo 50 já existente.
+- Atribuições de promessas ficam identificadas como conteúdo de devoção privada sem comprovação documental na imagem recebida.

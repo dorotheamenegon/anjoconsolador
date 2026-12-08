@@ -1,6 +1,6 @@
 /* Service Worker do Anjo Consolador — cache completo e verificado */
 const CACHE_PREFIX = "anjo-consolador-";
-const CACHE = CACHE_PREFIX + "20261207-mana-alimento-v15";
+const CACHE = CACHE_PREFIX + "20261208-hora-graca-v16";
 const ASSETS = [
   "./",
   "./desktop-layout.css",

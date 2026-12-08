@@ -1,0 +1,15 @@
+RELATÓRIO DE ATUALIZAÇÃO — ANJO CONSOLADOR v14
+
+Fonte integrada: folheto digital “As quinze orações reveladas por Nosso Senhor à Santa Brígida”, transcrição enviada nesta conversa.
+
+Alterações:
+- Confirmado que a devoção das quinze orações já estava no acervo; nenhum segundo cadastro duplicado foi criado.
+- Ajustada a ordem de leitura para que as invocações finais e o Pai-Nosso/Ave-Maria apareçam depois de cada oração, conforme a reprodução enviada.
+- Acrescentada, como variante, a oração final do folheto, preservando a oração final que já existia.
+- Ampliada a ficha “As promessas” com as afirmações completas do folheto, em linguagem de atribuição histórica.
+- Corrigida a referência a 5.475 chagas, número que aparece no folheto recebido.
+- Incluída advertência de que a aprovação atribuída a Pio IX não vem acompanhada do documento original na reprodução e de que a indulgência de “cem dias” é histórica, não uma concessão vigente.
+- Adicionadas referências bibliográficas específicas aos registros br-quinze e br-promessas.
+- Atualizado o cache offline para v14.
+
+Não foram removidas orações anteriores. O ZIP contém o aplicativo completo. Não houve publicação automática no GitHub.

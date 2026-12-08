@@ -24,3 +24,19 @@ ATUALIZACAO v8 — DEVOCOES COMPLEMENTARES NO ROTEIRO DIARIO
 DEVocoes COMPLEMENTARES POR DIA
 - Tercas e sextas-feiras: Terco das Lagrimas de Sangue (cadastro existente: ns-lagrimas).
 - Quartas-feiras: Oficio Josefino, com abertura direta em Matinas; as demais horas e o Oferecimento continuam disponiveis na aba Oficio Josefino.
+
+ATALHO PARA NOVENAS — v9
+- Botao Novenas adicionado ao roteiro da pagina inicial.
+- Novena das Almas — Santo Afonso de Ligorio: abre o primeiro dia (novena-1).
+- Novena das Almas — Padre Victor Jouet: abre os atos preparatorios e preludio (novena-victor-atos).
+- Novena em honra de Sao Jose: abre as orientacoes (sj-novena-obsequio-orientacoes).
+- Novena breve a Sao Jose: abre o cadastro existente (sj-novena-breve).
+- Novena das virtudes de Sao Jose: abre o cadastro existente (sj-novena-virtudes).
+- A oracao a Cristo Redentor pelas almas, presente no texto enviado antes da novena, ja consta no acervo como “A Cristo Redentor, pelas almas” (ID cristo-redentor), na secao Ladainhas e suplicas.
+
+
+ATUALIZACAO v10 — COMPLEMENTO DO ACERVO
+- Jaculatorias enriquecidas de indulgencias: conteudo historico completado, incluindo valores indicados na edicao.
+- Quatro grandes tesouros das almas: detalhes historicos do escapulario azul e da confraria do Rosario restaurados.
+- Preparacao para uma boa morte: Protestacao revisada para corrigir OCR.
+- Os valores historicos de indulgencias sao identificados como historicos e nao vigentes.

@@ -1,62 +1,16 @@
-ANJO CONSOLADOR — DEVOCIONARIO APRIMORADO (MESCLAGEM v4)
+ANJO CONSOLADOR — V15
+Atualização: integração de orações selecionadas do livro Maná ou alimento da alma devota, compilado por Frei Ambrósio Johanning, O.F.M., XXII edição, 1965.
 
-CONTEUDO
-- Acervo do arquivo ANJO CONSOLADOR ANTIGO E COMPLETO.zip comparado e preservado.
-- Nenhuma oracao foi duplicada: os titulos e textos da versao antiga ja estavam presentes no cadastro atual.
-- Mantidos os acrescimos posteriores: Missa de Defuntos (oracoes dos fieis), exercicio da Confraria do Preciosissimo Sangue e oracoes pelos moribundos.
+- Criada a aba Maná, com as orações e exercícios novos do livro organizados por finalidade.
+- Incluídas a oração da manhã e da noite, oração breve da noite, oferecimento diário ao Sagrado Coração, oração da Sagrada Família, orações para estudo, trabalho e refeições.
+- Incluídos o Memento pelos defuntos durante a Missa, oração pelas almas do purgatório, oração pelos agonizantes e oração por um enfermo.
+- Incluídas três devoções próprias de São José: pelos agonizantes, para alcançar uma boa morte e pelas almas do purgatório.
+- Acrescentada a fórmula do Ato heroico de caridade desta edição, sem substituir a fórmula já existente.
+- Criados acessos ao fac-símile para a Ladainha de Todos os Santos e para o método de assistir à Santa Missa.
+- Referências do livro foram associadas a orações que já existiam, sem duplicá-las.
+- Excluída a oração da manhã indicada como própria dos ministros da Igreja e não copiadas as partes próprias do sacerdote do Ordinário da Missa.
+- As concessões de indulgências impressas na edição de 1965 estão identificadas como históricas, não vigentes.
+- Incluídas também orações aos santos arcanjos Miguel, Gabriel e Rafael, aos santos anjos da guarda e a São Joaquim e Sant’Ana.
+- Incluído o PDF original para consulta offline; o PDF é carregado no cache do aplicativo quando aberto pela primeira vez enquanto houver conexão.
 
-LEITURA
-- Modo tradicional por etapas como padrao.
-- Opcao de oracao completa para leitura continua.
-- Preferencia e ponto de leitura guardados no aparelho.
-
-ORGANIZACAO
-- Treze secoes originais preservadas.
-- Cinco grupos tematicos para facilitar a navegacao.
-- Nenhuma secao ou oracao foi removida nesta mesclagem.
-
-DADOS E BACKUP
-- Favoritos, preferencias, progresso e grupo tematico podem ser exportados e restaurados na aba Guardadas.
-- Guarde periodicamente o arquivo JSON exportado.
-
-COMO USAR NO COMPUTADOR
-1. Extraia TODO o conteudo do ZIP para uma unica pasta.
-2. Nao mova nem renomeie os arquivos individuais.
-3. Abra index.html.
-
-COMO ATUALIZAR O GITHUB PAGES
-1. Substitua os arquivos antigos pelos arquivos desta pasta, mantendo tudo na raiz do repositorio.
-2. Aguarde a publicacao do GitHub Pages e recarregue a pagina.
-3. Se um aparelho conservar a versao anterior, abra o site novamente com internet para atualizar o cache.
-
-OFFLINE E INSTALACAO
-- A abertura local de index.html permite consultar o conteudo sem internet.
-- A instalacao PWA e a preparacao automatica do cache offline dependem da versao publicada em HTTPS.
-
-FONTES
-As referencias aparecem quando o cadastro permite identificar a obra. Quando a pagina especifica nao esta disponivel, isso e informado; nenhuma pagina e presumida.
-
-Consulte RELATORIO-DE-MESCLAGEM.txt para o resultado da comparacao com o arquivo antigo.
-
-
-ATUALIZACAO v5 — ABAS INDIVIDUAIS E CABECALHO COMPACTO
-- Restaurada a navegacao horizontal original com todas as secoes individuais.
-- Ofício Josefino, Ofício da Imaculada, Ofício das Almas, Vias-Sacras e Indulgencias permanecem como abas proprias.
-- Removidos os cinco botoes de tema empilhados que ocupavam altura excessiva no celular.
-- Faixa de abas com rolagem horizontal por toque e foco automatico na aba selecionada.
-- Cabecalho, controles de instalacao e status offline compactados em telas pequenas.
-- Cache do Service Worker atualizado para a versao v5.
-
-
-ATUALIZACAO v7 — CALENDARIO FIXO DOS MISTERIOS DO TERCO
-- Segunda e sabado: gozosos.
-- Terca e sexta: dolorosos.
-- Quarta e domingo: gloriosos.
-- Quinta: luminosos.
-- Removida a alternancia sazonal do domingo; o roteiro segue sempre o esquema semanal acima.
-- Cache do Service Worker atualizado para v7.
-ATUALIZACAO v8 — DEVOCOES COMPLEMENTARES NO ROTEIRO DIARIO
-- Tercas e sextas-feiras: atalho para o Terco das Lagrimas de Sangue (cadastro existente: ns-lagrimas).
-- Quartas-feiras: atalho para o Oficio Josefino, abrindo Matinas e permitindo seguir pelas demais horas na aba propria.
-- Nenhum texto foi duplicado ou alterado.
-- Cache offline atualizado para v8.
+Extraia todos os arquivos para a mesma pasta e publique a pasta inteira na raiz do GitHub Pages. Não renomeie arquivos individuais.

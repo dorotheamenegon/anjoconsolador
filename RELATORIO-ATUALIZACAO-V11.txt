@@ -1,0 +1,14 @@
+ANJO CONSOLADOR — ATUALIZAÇÃO V11
+
+Conteúdo integrado a partir do texto fornecido:
+- Colóquios com o Crucifixo (texto ampliado).
+- Ladainha para a boa morte e oração final.
+- Ofício da agonia.
+- Durante a agonia — assistência ao moribundo.
+- Depois de expirar.
+
+As orações já existentes foram atualizadas em vez de duplicadas quando correspondiam ao mesmo trecho. As novas entradas usam os IDs fl-agonia, fl-partida, fl-minha-morte, fl-ladainha-boa-morte e fl-depois-expirar.
+
+Nota editorial: a referência de indulgência da Ladainha para a boa morte é apresentada como concessão histórica impressa na edição, não como concessão vigente.
+
+As fórmulas incluídas são orações para uso dos fiéis. Não foram acrescentadas fórmulas reservadas ao sacerdote.

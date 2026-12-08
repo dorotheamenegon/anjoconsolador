@@ -1,0 +1,5 @@
+ANJO CONSOLADOR — V12
+
+Foram acrescentadas referencias bibliograficas e paginas impressas para as oracoes identificadas em O Anjo Consolador. As fontes anteriores foram preservadas. Consulte REFERENCIAS-ORACOES-V12.txt para a relacao de secoes e paginas.
+
+O Service Worker foi atualizado para a versao v12, de modo a substituir o cache anterior.

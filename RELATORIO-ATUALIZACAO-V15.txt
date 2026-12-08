@@ -1,0 +1,37 @@
+RELATÓRIO DE ATUALIZAÇÃO — ANJO CONSOLADOR V15
+
+Base: Anjo-Consolador-Quinze-Oracoes-Santa-Brigida-v14.zip.
+Fonte integrada: Maná ou alimento da alma devota — Orações e exercícios piedosos, compilado por Frei Ambrósio Johanning, O.F.M., XXII edição, 1965, Editora Vozes.
+
+ALTERAÇÕES
+Total: 19 novos registros nativos ou acessos ao fac-símile, além de referências complementares em fichas existentes.
+1. Adicionada a aba Maná à navegação horizontal.
+2. Incluída a oração da manhã em sequência contínua (pp. 9–13), excluindo a oração indicada como própria dos ministros da Igreja.
+3. Incluídos o oferecimento diário ao Sagrado Coração (p. 15) e a oração diária à Sagrada Família (pp. 15–16).
+4. Incluídas orações para estudo, trabalho e refeições (pp. 18–19).
+5. Incluídas a oração da noite (pp. 19–21) e a oração breve do Completório (p. 22).
+6. Incluído o Memento pelos defuntos durante a Santa Missa (p. 31).
+7. Incluídas oração pelas almas do purgatório (p. 289), oração pelos agonizantes (p. 289) e oração por um enfermo (p. 290).
+8. Incluídas oração a São José pelos agonizantes (p. 259), oração para obter uma boa morte (p. 259) e oração a São José pelas almas do purgatório (pp. 263–264).
+9. Incluída uma fórmula alternativa do Ato heroico de caridade (pp. 300–301), preservando a fórmula anterior.
+10. Incluídos acessos ao fac-símile para a Ladainha de Todos os Santos (pp. 290–297) e o método de assistir à Santa Missa meditando a Paixão (pp. 23–37).
+11. Acrescentadas referências do Maná a fichas existentes, sem duplicar as orações correspondentes.
+12. O bloco de fonte agora permite abrir diferentes PDFs por página; foram adicionados atalhos internos entre orações relacionadas.
+13. Incluídas orações aos três santos arcanjos, aos santos anjos da guarda e a São Joaquim e Sant’Ana (pp. 264–266).
+
+CRITÉRIOS
+- A paginação exibida é a impressa no livro.
+- A edição de 1965 reproduz concessões históricas de indulgências; elas não são apresentadas como vigentes.
+- Não foram copiadas as partes próprias do sacerdote do Ordinário da Missa.
+- A oração matinal que o livro identifica como própria dos ministros da Igreja foi excluída.
+- A Ladainha de Todos os Santos e o método extenso da Missa permanecem no fac-símile para evitar erros de OCR e preservar a ordem original.
+
+VALIDAÇÃO
+- Sintaxe JavaScript e Service Worker.
+- Identificadores únicos no acervo.
+- Links de fonte apontam para arquivos incluídos no ZIP.
+- Cache offline versionado como v15.
+- Manifesto de hashes recalculado.
+- Integridade do ZIP verificada.
+
+A publicação no GitHub Pages não foi executada. O teste visual final deve ser feito no navegador e no celular.

@@ -27,3 +27,10 @@ ATUALIZACAO v7 — CORRECAO DO TERCO DO DIA
 - Corrigido o esquema semanal conforme solicitado: segunda/sabado gozosos; terca/sexta dolorosos; quarta/domingo gloriosos; quinta luminosos.
 - Removida a regra sazonal que substituia os misterios do domingo conforme Advento/Quaresma/Tempo Pascal.
 - Nenhum texto de oracao, titulo, identificador ou aba foi alterado nesta correcao.
+
+
+ATUALIZACAO v10 — COMPLEMENTO DE TEXTO
+- O registro existente "Jaculatórias aplicáveis às almas" foi atualizado para "Jaculatórias enriquecidas de indulgências" e completado com os numeros historicos de cada invocacao, mantendo o mesmo ID.
+- O registro existente "Os quatro grandes tesouros" foi ampliado com os detalhes completos do escapulario azul e da confraria do Rosario, mantendo o mesmo ID.
+- A Protestacao para a boa morte recebeu correcao de erros evidentes de OCR a partir do texto fornecido; nenhum conteudo posterior da secao foi removido.
+- Os numeros de indulgencias foram rotulados como historicos e nao vigentes.

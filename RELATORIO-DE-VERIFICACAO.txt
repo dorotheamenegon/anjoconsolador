@@ -1,5 +1,5 @@
 ANJO CONSOLADOR — RELATORIO DE VERIFICACAO
-Versao: 2026-12-06-roteiro-devocoes-v8
+Versao: 2026-12-06-atalho-novenas-v9
 
 ALTERACOES v8
 - Tercas e sextas-feiras: o roteiro diario oferece o Terco das Lagrimas de Sangue (ID ns-lagrimas), reutilizando o cadastro existente.
@@ -17,3 +17,39 @@ VERIFICACOES ESTATICAS
 
 LIMITACAO
 O teste visual automatizado no navegador nao concluiu neste ambiente. Recomenda-se tocar nos novos atalhos numa instalacao local ou publicada para confirmar a navegacao no aparelho.
+
+
+ALTERACAO v9 — ACESSO AS NOVENAS
+- Botao “Novenas” adicionado ao roteiro da pagina inicial.
+- Menu expansivel oferece cinco entradas: Novena das Almas (Santo Afonso), Novena das Almas (Pe. Victor Jouet), Novena em honra de Sao Jose, Novena breve a Sao Jose e Novena das virtudes de Sao Jose.
+- Cada entrada aponta para um cadastro existente e abre a primeira parte/orientacao correspondente.
+- A oracao “A Cristo Redentor, pelas almas” (ID cristo-redentor) ja existia na secao Ladainhas e suplicas; nao foi duplicada.
+- O texto da Novena das Almas de Santo Afonso ja estava cadastrado nos nove dias; o novo botao apenas facilita o acesso.
+
+VERIFICACOES v9
+- JavaScript validado com node --check.
+- IDs e titulos de destino confirmados no codigo principal.
+- Cache offline atualizado para v9.
+- Arquivos e hashes regenerados.
+- Teste visual interativo no navegador nao executado neste ambiente.
+
+
+ATUALIZACAO v10 — JACULATORIAS E TESOUROS
+- Jaculatorias enriquecidas: 20 invocacoes na secao "Uma vez por dia" e 16 na secao "Cada vez", com os numeros historicos de indulgencias reproduzidos conforme o texto fornecido.
+- Quatro grandes tesouros: adicionados os detalhes historicos do escapulario azul e da confraria do Rosario, incluindo os numeros de dias registrados na edicao.
+- Preparacao para uma boa morte: corrigidos erros evidentes de OCR na Protestacao e mantidas as demais oracoes da secao.
+- Nota de cautela incluida: os numeros historicos de dias nao devem ser tomados como concessoes vigentes.
+
+VERIFICACOES v10
+- node --check aprovado para os scripts JavaScript.
+- Referencias locais do HTML e recursos do Service Worker conferidos.
+- Quantidade de jaculatorias conferida: 20 + 16.
+- Numeros historicos conferidos: 50, 25, 100, 200 e 300 dias; e 2.025, 101.250, 303.750 e 40.000 dias nos quatro tesouros, conforme o texto fornecido.
+- Nenhum novo ID de oracao foi criado; os registros existentes foram completados sem duplicacao.
+- Teste visual interativo no navegador nao executado neste ambiente.
+
+
+ATUALIZACAO V11
+- Textos da boa morte, ladainha, Ofício da agonia, assistência durante a agonia e orações depois de expirar incorporados.
+- Entradas com IDs estáveis, sem duplicar os textos de partida da alma já existentes.
+- Referências de fonte registradas e cache offline atualizado.

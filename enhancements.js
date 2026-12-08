@@ -17,9 +17,91 @@
   ];
 
 
+  const ANJO_BIBLIO = "E. da S. V. (Redentorista), comp., O Anjo Consolador: piedosos exerc\u00edcios, leituras e ora\u00e7\u00f5es dedicadas \u00e0 venera\u00e7\u00e3o das almas do Purgat\u00f3rio. Petr\u00f3polis: Editora Vozes, edi\u00e7\u00e3o com imprimaturs de 1939\u20131940. Pagina\u00e7\u00e3o impressa da obra.";
+  const anjoRef = (pages, note = "") => `${ANJO_BIBLIO} ${pages}.${note ? ` ${note}` : ""}`;
   const exactSources = {
     "faber-confraria-precioso-sangue": "Pe. Frederico William Faber, Tudo por Jesus — Caminhos fáceis do amor divino, tradução portuguesa, pp. 9–11.",
     "faber-agonia-moribundos": "Pe. Frederico William Faber, Tudo por Jesus — Caminhos fáceis do amor divino, tradução portuguesa, pp. 24–25.",
+
+    "oracao-manha-oferecimento": anjoRef("pp. 7–9"),
+    "oracao-sao-jose-manha": anjoRef("p. 10"),
+    "oracao-anjo-guarda-manha": anjoRef("p. 10"),
+    "oracao-noite-diaria": anjoRef("pp. 11–12"),
+    "exame-consciencia-noite": anjoRef("p. 12"),
+    "oracao-almas-noite": anjoRef("p. 12"),
+    "aceitacao-morte": anjoRef("p. 13"),
+    "missa-defuntos": anjoRef("pp. 14–34", "No aplicativo, foram mantidas as partes destinadas aos fiéis e omitidas as fórmulas próprias do sacerdote."),
+
+    "comunhao": anjoRef("p. 47"),
+    "oracao-jesus-crucificado-diaria": anjoRef("p. 49"),
+    "alma-de-cristo": anjoRef("pp. 49–50"),
+
+    "terc-rosario-gozosos": anjoRef("pp. 53–59"),
+    "terc-rosario-dolorosos": anjoRef("pp. 53–59"),
+    "terc-rosario-gloriosos": anjoRef("pp. 53–59"),
+    "terc-rosario-luminosos": "Acréscimo posterior: os mistérios luminosos não constam na edição de O Anjo Consolador consultada, cujo imprimatur é de 1939–1940.",
+    "terc-ladainha-ns": anjoRef("pp. 58–59"),
+
+    "visita-santissimo-sacramento": anjoRef("pp. 62–65"),
+    "oracao-santissima-virgem-visita": anjoRef("pp. 66–67"),
+    "oracao-sao-jose-protetor-visita": anjoRef("p. 68"),
+    "via-sacra-tradicional-14-estacoes": anjoRef("pp. 70–87"),
+
+    "mes-matinas": anjoRef("pp. 211–212"),
+    "mes-prima": anjoRef("pp. 212–213"),
+    "mes-terca": anjoRef("pp. 214–215"),
+    "mes-sexta": anjoRef("pp. 215–216"),
+    "mes-noa": anjoRef("pp. 216–217"),
+    "mes-vesperas": anjoRef("pp. 217–218"),
+    "mes-completas": anjoRef("pp. 219–220"),
+    "mes-oferecimento": anjoRef("p. 220"),
+    "oferecimento-oficio": anjoRef("p. 220"),
+    "responsorio": anjoRef("p. 221"),
+
+    "mes-semana-domingo": anjoRef("pp. 222–224"),
+    "mes-semana-segunda": anjoRef("pp. 222–224"),
+    "mes-semana-terca": anjoRef("pp. 222–224"),
+    "mes-semana-quarta": anjoRef("pp. 222–224"),
+    "mes-semana-quinta": anjoRef("pp. 222–224"),
+    "mes-semana-sexta": anjoRef("pp. 222–224"),
+    "mes-semana-sabado": anjoRef("pp. 222–224"),
+    "de-profundis": anjoRef("p. 225"),
+    "coroa": anjoRef("pp. 226–227"),
+    "mes-coroa-defuntos": anjoRef("pp. 226–227"),
+    "ladainha": anjoRef("pp. 228–230"),
+    "perpetuo-socorro": anjoRef("pp. 231–233"),
+    "todas": anjoRef("p. 234"),
+    "oracao-todas-almas": anjoRef("p. 234"),
+    "mes-oracao-todas-almas": anjoRef("p. 234"),
+    "pais": anjoRef("p. 234"),
+    "oracao-pais-falecidos": anjoRef("p. 234"),
+    "filho": anjoRef("p. 235"),
+    "oracao-filho-falecido": anjoRef("p. 235"),
+    "recem-falecido": anjoRef("p. 235"),
+    "oracao-falecido-recente": anjoRef("p. 235"),
+    "suplicas": anjoRef("pp. 236–237"),
+    "mes-suplicas-almas": anjoRef("pp. 236–237"),
+    "miguel": anjoRef("p. 238"),
+    "oracao-sao-miguel-almas": anjoRef("p. 238"),
+    "salve-mortos": anjoRef("p. 238"),
+    "esquecidas": anjoRef("p. 239"),
+    "cristo-redentor": anjoRef("p. 240"),
+    "oracao-cristo-redentor-almas": anjoRef("p. 240"),
+
+    "pai-nosso": anjoRef("pp. 254–255"),
+    "pn-painosso": `${anjoRef("pp. 254–255")} Texto também presente no folheto O Pai-Nosso das Almas do Purgatório, pp. 1–2.`,
+    "ave-maria": anjoRef("pp. 256–257"),
+    "jaculatorias": anjoRef("pp. 259–261"),
+    "tesouros": anjoRef("p. 262"),
+    "mes-preparacao-boa-morte": anjoRef("pp. 262–263"),
+    "fl-minha-morte": anjoRef("pp. 264–266"),
+    "fl-ladainha-boa-morte": anjoRef("pp. 267–268"),
+    "kp-perdao": anjoRef("pp. 271–272"),
+    "fl-agonia": anjoRef("pp. 269–270"),
+    "fl-partida": anjoRef("pp. 270–272"),
+    "fl-depois-expirar": anjoRef("pp. 272–273"),
+    "br-quinze": "Folheto digital ‘As quinze orações reveladas por Nosso Senhor à Santa Brígida’, reprodução fornecida pelo usuário, páginas internas 2–23. O folheto afirma que o texto provém de livro impresso em Tolosa em 1740, publicado pelo Pe. Adriano Parvilliers, SJ, e atribui aprovação a Pio IX em 31/05/1862; o documento de aprovação não acompanha a reprodução. A sequência principal já estava cadastrada no aplicativo; foram ajustadas as respostas finais conforme esta variante textual.",
+    "br-promessas": "Mesmo folheto digital ‘As quinze orações reveladas por Nosso Senhor à Santa Brígida’, páginas internas 3–5. As promessas e a menção a 100 dias de indulgência são registradas como alegações históricas da reprodução, não como garantias doutrinais ou concessões vigentes.",
   };
 
   function sourceFor(id, book) {
@@ -291,6 +373,67 @@
       });
       panel.append(card);
     }
+
+    // Acesso direto às novenas já existentes no acervo, sem duplicar seus textos.
+    const novenaToggle = el("button");
+    novenaToggle.type = "button";
+    novenaToggle.setAttribute("aria-expanded", "false");
+    novenaToggle.style.cssText = `display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:5px 0 9px;padding:14px;border:1px solid ${colors.gold};border-radius:14px;background:${colors.surface2};color:${colors.fg};text-align:left;cursor:pointer;`;
+    const novenaCopy = el("span");
+    novenaCopy.style.cssText = "display:block;min-width:0;";
+    const novenaLabel = el("span", "Novenas");
+    novenaLabel.style.cssText = `display:block;color:${colors.gold};font:500 10px/1.4 Outfit,system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;`;
+    const novenaDescription = el("span", "Acesse uma novena e continue pelos dias seguintes.");
+    novenaDescription.style.cssText = `display:block;margin-top:4px;color:${colors.muted};font:12px/1.4 Outfit,system-ui,sans-serif;`;
+    const novenaChevron = el("span", "＋");
+    novenaChevron.setAttribute("aria-hidden", "true");
+    novenaChevron.style.cssText = `flex:none;color:${colors.gold};font:400 22px/1 Outfit,system-ui,sans-serif;`;
+    novenaCopy.append(novenaLabel, novenaDescription);
+    novenaToggle.append(novenaCopy, novenaChevron);
+
+    const novenaList = el("div");
+    novenaList.style.cssText = `display:none;gap:7px;margin:0 0 12px;padding:10px;border:1px solid ${colors.line};border-radius:14px;background:${colors.bg};`;
+    const savedNovenaDay = Math.min(9, Math.max(1, Number(readPrefs().novenaDay) || 1));
+    const novenaOrdinals = ["primeiro", "segundo", "terceiro", "quarto", "quinto", "sexto", "sétimo", "oitavo", "nono"];
+    const savedNovenaTitle = `Novena — ${novenaOrdinals[savedNovenaDay - 1]} dia`;
+    const novenaOptions = [
+      { title: "Novena das Almas — Santo Afonso de Ligório", tab: "Mês das Almas", targetTitle: savedNovenaTitle, note: `Nove dias pelas almas do Purgatório. Continuar no dia ${savedNovenaDay}.` },
+      { title: "Novena das Almas — Padre Victor Jouet", tab: "Mês das Almas", targetTitle: "Atos preparatórios e prelúdio", note: "Nove dias de oração pelas almas do Purgatório." },
+      { title: "Novena em honra de São José", tab: "São José", targetTitle: "Novena em honra de São José — orientações", note: "Preparação de nove dias, com oração comum e meditações." },
+      { title: "Novena breve a São José", tab: "São José", targetTitle: "Novena breve", note: "Uma forma breve de devoção a São José." },
+      { title: "Novena das virtudes de São José", tab: "São José", targetTitle: "Novena das virtudes", note: "Meditação das virtudes do Patriarca." },
+    ];
+    novenaToggle.addEventListener("click", () => {
+      const opening = novenaList.style.display === "none";
+      novenaList.style.display = opening ? "grid" : "none";
+      novenaToggle.setAttribute("aria-expanded", String(opening));
+      novenaChevron.textContent = opening ? "−" : "＋";
+    });
+    for (const item of novenaOptions) {
+      const option = el("button");
+      option.type = "button";
+      option.style.cssText = `display:block;width:100%;padding:11px 12px;border:1px solid ${colors.line};border-radius:11px;background:${colors.surface};color:${colors.fg};text-align:left;cursor:pointer;`;
+      const optionTitle = el("span", item.title);
+      optionTitle.style.cssText = "display:block;font:400 16px/1.35 Literata,Georgia,serif;";
+      const optionNote = el("span", item.note);
+      optionNote.style.cssText = `display:block;margin-top:3px;color:${colors.muted};font:11px/1.4 Outfit,system-ui,sans-serif;`;
+      option.append(optionTitle, optionNote);
+      option.addEventListener("click", () => {
+        const navButton = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim() === item.tab);
+        if (navButton) navButton.click();
+        const findPrayer = () => {
+          const target = [...ROOT.querySelectorAll("button")].find((b) => {
+            const label = b.textContent.trim();
+            return label === item.targetTitle || label.startsWith(item.targetTitle);
+          });
+          if (target) target.click();
+        };
+        [120, 350, 700].forEach((delay) => window.setTimeout(findPrayer, delay));
+      });
+      novenaList.append(option);
+    }
+    panel.append(novenaToggle, novenaList);
+
     const caption = el("p", "O roteiro muda automaticamente conforme o dia da semana e a data do mês.");
     caption.style.cssText = `margin:4px 0 0;color:${colors.muted};font:11px/1.45 Outfit,system-ui,sans-serif;`;
     panel.append(caption);
@@ -302,6 +445,8 @@
     if (!article) return;
     const refs = [
       { re: /de profundis/i, title: "De profundis", tab: "Mês das Almas" },
+      { re: /durante a agonia — assistência ao moribundo/i, title: "Durante a agonia — assistência ao moribundo", tab: "Almas" },
+      { re: /depois de expirar/i, title: "Depois de expirar", tab: "Almas" },
     ];
     for (const block of [...article.querySelectorAll("p,li")]) {
       if (block.dataset.anjoLinksDone) continue;

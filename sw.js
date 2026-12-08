@@ -1,10 +1,11 @@
 /* Service Worker do Anjo Consolador — cache completo e verificado */
 const CACHE_PREFIX = "anjo-consolador-";
-const CACHE = CACHE_PREFIX + "20261206-roteiro-diario-v8";
+const CACHE = CACHE_PREFIX + "20261207-mana-alimento-v15";
 const ASSETS = [
   "./",
   "./desktop-layout.css",
   "./enhancements.js",
+  "./escudo-admiravel.pdf",
   "./icone-180.png",
   "./icone-192.png",
   "./icone-512.png",
@@ -38,8 +39,9 @@ const ASSETS = [
   "./outfit-latin-ext-600-normal-CWJcPgd7.woff",
   "./pwa.js"
 ];
+const OPTIONAL_ASSETS = ["./alimento-almas-devotas.pdf"];
 const OFFLINE_FALLBACK = new URL("index.html", self.registration.scope).href;
-self.addEventListener("install", (event) => { event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())); });
+self.addEventListener("install", (event) => { event.waitUntil(caches.open(CACHE).then(async (cache) => { await cache.addAll(ASSETS); try { await cache.addAll(OPTIONAL_ASSETS); } catch {} }).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (event) => { event.waitUntil((async () => { const keys = await caches.keys(); await Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key))); await self.clients.claim(); const windows = await self.clients.matchAll({ type: "window", includeUncontrolled: true }); for (const client of windows) client.postMessage({ type: "ANJO_OFFLINE_CACHE_READY", ready: true, cache: CACHE }); })()); });
-self.addEventListener("message", (event) => { if (!event.data || event.data.type !== "ANJO_CHECK_OFFLINE_CACHE") return; const port = event.ports && event.ports[0]; if (!port) return; event.waitUntil((async () => { const cache = await caches.open(CACHE); const missing = []; for (const asset of ASSETS) { const url = new URL(asset, self.registration.scope).href; if (!(await cache.match(url))) missing.push(asset); } port.postMessage({ type: "ANJO_OFFLINE_CACHE_STATUS", ready: missing.length === 0, cache: CACHE, missing }); })()); });
+self.addEventListener("message", (event) => { if (!event.data || event.data.type !== "ANJO_CHECK_OFFLINE_CACHE") return; const port = event.ports && event.ports[0]; if (!port) return; event.waitUntil((async () => { const cache = await caches.open(CACHE); const missing = []; for (const asset of [...ASSETS, ...OPTIONAL_ASSETS]) { const url = new URL(asset, self.registration.scope).href; if (!(await cache.match(url))) missing.push(asset); } port.postMessage({ type: "ANJO_OFFLINE_CACHE_STATUS", ready: missing.length === 0, cache: CACHE, missing }); })()); });
 self.addEventListener("fetch", (event) => { const request = event.request; if (request.method !== "GET") return; const url = new URL(request.url); if (url.origin !== self.location.origin) return; event.respondWith((async () => { const cache = await caches.open(CACHE); const cached = await cache.match(request); if (cached) return cached; try { const response = await fetch(request); if (response.ok && response.type !== "opaque") await cache.put(request, response.clone()); return response; } catch { if (request.mode === "navigate") return (await cache.match(OFFLINE_FALLBACK)) || Response.error(); return Response.error(); } })()); });

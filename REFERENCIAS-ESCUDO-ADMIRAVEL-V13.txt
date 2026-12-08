@@ -1,0 +1,13 @@
+ANJO CONSOLADOR — INTEGRAÇÃO DO ESCUDO ADMIRÁVEL (V13)
+
+Obra incorporada como fonte offline: Manoel José, Escudo Admirável para os Males da Vida, terceira edição, Porto, 1802. O índice do original encontra-se nas páginas impressas 371–376.
+
+Foram criadas 20 fichas de novenas, com acesso direto ao fac-símile original na página de início indicada pelo índice. Foram criadas também 19 fichas de outras devoções, cânticos, jaculatórias, métodos e exercícios. O PDF completo foi incluído no pacote e no cache offline; os botões abrem a página impressa correspondente (considerando a paginação do PDF digitalizado).
+
+Novenas indexadas: Desterro de Jesus, Maria e José (p. 37); Santíssima Trindade (p. 138); Espírito Santo (p. 153); Menino Deus (p. 159); Eucaristia (p. 172); Sagrado Coração de Jesus (p. 176); Ascensão (p. 180); Novena geral para festas de Cristo (p. 184); novenas de Nossa Senhora pelas festas da Igreja (p. 188), Dores (p. 191), Pureza (p. 206), Puríssimo Coração (p. 212) e novena geral mariana (p. 219); São José (p. 228); Santa Ana (p. 232); São Joaquim (p. 236); São Filipe Néri (p. 241); Santo Antônio (p. 245); São Miguel (p. 258); novena geral para qualquer santo ou santa (p. 267).
+
+Outras fichas: Cântico de Benedictus (p. 156); jaculatórias da Circuncisão (p. 168); Cântico Doloroso de Maria (p. 195); oração para eleger Maria como Mãe e Protetora (p. 198); jaculatórias das festas de Nossa Senhora (p. 223); Salmo Laudate Dominum (p. 239); Responso de Santo Antônio (p. 249); Bendito de Santo Antônio (p. 251); Bendito de São Miguel (p. 263); método para assistir à Missa (p. 279); exercício de Confissão e Comunhão (p. 283); Estação do Santíssimo meditada (p. 309); visita à igreja em jubileu (p. 312); Coroas Gozosa, Dolorosa e Gloriosa (pp. 326, 329 e 332); visita ao Santíssimo Sacramento (p. 336); visita à Santíssima Virgem (p. 350); Hino Te Matrem Dei Laudamus (p. 359).
+
+Nota de fidelidade: nesta versão, as fichas do Escudo Admirável apontam para o texto fac-similar, sem transcrição OCR dos textos extensos. Isso evita erros de leitura da impressão antiga. O conteúdo original permanece disponível offline e pode ser lido dentro do PDF. O Te Deum já existente no aplicativo não foi duplicado.
+
+As indulgências e práticas disciplinares descritas na edição de 1802 são históricas e não são apresentadas como concessões atualmente vigentes.

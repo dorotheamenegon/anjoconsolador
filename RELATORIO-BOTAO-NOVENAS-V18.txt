@@ -1,0 +1,10 @@
+ANJO CONSOLADOR — BOTÃO DIRETO DE NOVENAS v18
+
+- Adicionado à página inicial um botão destacado “Novenas”.
+- O botão abre o índice geral de orações já filtrado por “Novena”, reunindo as novenas de todas as fontes do devocionário.
+- O acesso utiliza o filtro nativo do aplicativo; não cria cópias de orações nem mantém uma lista paralela.
+- O bloco expansível antigo da página inicial foi substituído pelo atalho direto.
+- Incluída mensagem de retorno caso a navegação ou o filtro não sejam encontrados.
+- Atualizada a versão do cache offline para v18.
+
+Nenhum texto de oração foi alterado ou removido.

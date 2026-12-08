@@ -391,86 +391,49 @@
       panel.append(card);
     }
 
-    // Acesso direto às novenas já existentes no acervo, sem duplicar seus textos.
-    const novenaToggle = el("button");
-    novenaToggle.type = "button";
-    novenaToggle.setAttribute("aria-expanded", "false");
-    novenaToggle.style.cssText = `display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:5px 0 9px;padding:14px;border:1px solid ${colors.gold};border-radius:14px;background:${colors.surface2};color:${colors.fg};text-align:left;cursor:pointer;`;
+    // Atalho direto para o índice geral de novenas. Usa o filtro nativo do aplicativo,
+    // reunindo as novenas de todas as fontes sem duplicar nem manter listas paralelas.
+    const novenaButton = el("button");
+    novenaButton.type = "button";
+    novenaButton.id = "anjo-open-all-novenas";
+    novenaButton.setAttribute("aria-label", "Abrir a lista completa de novenas");
+    novenaButton.style.cssText = `display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:8px 0 12px;padding:16px;border:1px solid ${colors.gold};border-radius:15px;background:${colors.gold};color:${colors.bg};text-align:left;cursor:pointer;box-shadow:0 5px 18px #0003;`;
     const novenaCopy = el("span");
     novenaCopy.style.cssText = "display:block;min-width:0;";
     const novenaLabel = el("span", "Novenas");
-    novenaLabel.style.cssText = `display:block;color:${colors.gold};font:500 10px/1.4 Outfit,system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;`;
-    const novenaDescription = el("span", "Acesse uma novena e continue pelos dias seguintes.");
-    novenaDescription.style.cssText = `display:block;margin-top:4px;color:${colors.muted};font:12px/1.4 Outfit,system-ui,sans-serif;`;
-    const novenaChevron = el("span", "＋");
-    novenaChevron.setAttribute("aria-hidden", "true");
-    novenaChevron.style.cssText = `flex:none;color:${colors.gold};font:400 22px/1 Outfit,system-ui,sans-serif;`;
+    novenaLabel.style.cssText = "display:block;font:600 16px/1.3 Outfit,system-ui,sans-serif;";
+    const novenaDescription = el("span", "Abrir todas as novenas do devocionário");
+    novenaDescription.style.cssText = `display:block;margin-top:3px;color:${colors.bg};opacity:.82;font:12px/1.4 Outfit,system-ui,sans-serif;`;
+    const novenaArrow = el("span", "→");
+    novenaArrow.setAttribute("aria-hidden", "true");
+    novenaArrow.style.cssText = "flex:none;font:500 25px/1 Outfit,system-ui,sans-serif;";
     novenaCopy.append(novenaLabel, novenaDescription);
-    novenaToggle.append(novenaCopy, novenaChevron);
-
-    const novenaList = el("div");
-    novenaList.style.cssText = `display:none;gap:7px;margin:0 0 12px;padding:10px;border:1px solid ${colors.line};border-radius:14px;background:${colors.bg};`;
-    const savedNovenaDay = Math.min(9, Math.max(1, Number(readPrefs().novenaDay) || 1));
-    const novenaOrdinals = ["primeiro", "segundo", "terceiro", "quarto", "quinto", "sexto", "sétimo", "oitavo", "nono"];
-    const savedNovenaTitle = `Novena — ${novenaOrdinals[savedNovenaDay - 1]} dia`;
-    const novenaOptions = [
-      { title: "Novena das Almas — Santo Afonso de Ligório", tab: "Almas", targetTitle: savedNovenaTitle, note: `Nove dias pelas almas do Purgatório. Continuar no dia ${savedNovenaDay}.` },
-      { title: "Novena das Almas — Padre Victor Jouet", tab: "Almas", targetTitle: "Atos preparatórios e prelúdio", note: "Nove dias de oração pelas almas do Purgatório." },
-      { title: "Novena em honra de São José", tab: "São José", targetTitle: "Novena em honra de São José — orientações", note: "Preparação de nove dias, com oração comum e meditações." },
-      { title: "Novena breve a São José", tab: "São José", targetTitle: "Novena breve", note: "Uma forma breve de devoção a São José." },
-      { title: "Novena das virtudes de São José", tab: "São José", targetTitle: "Novena das virtudes", note: "Meditação das virtudes do Patriarca." },
-    ];
-    novenaToggle.addEventListener("click", () => {
-      const opening = novenaList.style.display === "none";
-      novenaList.style.display = opening ? "grid" : "none";
-      novenaToggle.setAttribute("aria-expanded", String(opening));
-      novenaChevron.textContent = opening ? "−" : "＋";
-    });
-    for (const item of novenaOptions) {
-      const option = el("button");
-      option.type = "button";
-      option.style.cssText = `display:block;width:100%;padding:11px 12px;border:1px solid ${colors.line};border-radius:11px;background:${colors.surface};color:${colors.fg};text-align:left;cursor:pointer;`;
-      const optionTitle = el("span", item.title);
-      optionTitle.style.cssText = "display:block;font:400 16px/1.35 Literata,Georgia,serif;";
-      const optionNote = el("span", item.note);
-      optionNote.style.cssText = `display:block;margin-top:3px;color:${colors.muted};font:11px/1.4 Outfit,system-ui,sans-serif;`;
-      option.append(optionTitle, optionNote);
-      option.dataset.novenaTarget = item.targetTitle;
-      option.addEventListener("click", () => {
-        const navRow = ROOT.querySelector("header .overflow-x-auto");
-        const navButtons = [...(navRow || ROOT).querySelectorAll("button")];
-        const normalize = (value) => (value || "").trim().toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-        const navButton = navButtons.find((b) => normalize(b.textContent) === normalize(item.tab));
-        if (!navButton) {
-          showNovenaMessage(`Não encontrei a seção “${item.tab}”. Abra a aba correspondente em Orações.`);
+    novenaButton.append(novenaCopy, novenaArrow);
+    novenaButton.addEventListener("click", () => {
+      const headerRow = ROOT.querySelector("header .overflow-x-auto");
+      const normalize = (value) => (value || "").trim().toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const monthTab = [...(headerRow || ROOT).querySelectorAll("button")].find((b) => normalize(b.textContent) === normalize("Mês das Almas"));
+      if (!monthTab) {
+        showNovenaMessage("Não encontrei a navegação das seções. Abra a aba Orações e tente novamente.");
+        return;
+      }
+      monthTab.click();
+      const startedAt = Date.now();
+      const openNovenaIndex = () => {
+        const filterButton = [...ROOT.querySelectorAll("button")].find((b) => b !== novenaButton && normalize(b.textContent) === normalize("Novenas"));
+        if (filterButton) {
+          filterButton.click();
           return;
         }
-        navButton.click();
-        const startedAt = Date.now();
-        const findPrayer = () => {
-          const target = [...ROOT.querySelectorAll("button")].find((b) => {
-            if (b === option || b === novenaToggle) return false;
-            const label = b.textContent.trim();
-            return label === item.targetTitle || label.startsWith(item.targetTitle);
-          });
-          if (target) {
-            target.click();
-            novenaList.style.display = "none";
-            novenaToggle.setAttribute("aria-expanded", "false");
-            novenaChevron.textContent = "＋";
-            return;
-          }
-          if (Date.now() - startedAt < 3000) {
-            window.setTimeout(findPrayer, 100);
-          } else {
-            showNovenaMessage(`Não encontrei “${item.targetTitle}” na seção ${item.tab}. Confira se a versão mais recente foi publicada e atualize a página.`);
-          }
-        };
-        window.setTimeout(findPrayer, 80);
-      });
-      novenaList.append(option);
-    }
-    panel.append(novenaToggle, novenaList);
+        if (Date.now() - startedAt < 3000) {
+          window.setTimeout(openNovenaIndex, 100);
+        } else {
+          showNovenaMessage("Não consegui abrir o índice de novenas. Confira se a versão completa foi publicada e atualize o aplicativo.");
+        }
+      };
+      window.setTimeout(openNovenaIndex, 100);
+    });
+    panel.append(novenaButton);
 
     const caption = el("p", "O roteiro muda automaticamente conforme o dia da semana e a data do mês.");
     caption.style.cssText = `margin:4px 0 0;color:${colors.muted};font:11px/1.45 Outfit,system-ui,sans-serif;`;

@@ -1,6 +1,6 @@
 /* Service Worker do Anjo Consolador — cache completo e verificado */
 const CACHE_PREFIX = "anjo-consolador-";
-const CACHE = CACHE_PREFIX + "20261208-novenas-corrigidas-v17";
+const CACHE = CACHE_PREFIX + "20261208-oracoes-diarias-dies-irae-v19";
 const ASSETS = [
   "./",
   "./desktop-layout.css",

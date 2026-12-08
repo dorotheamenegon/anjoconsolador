@@ -1,19 +1,7 @@
-ANJO CONSOLADOR — V15
-Atualização: integração de orações selecionadas do livro Maná ou alimento da alma devota, compilado por Frei Ambrósio Johanning, O.F.M., XXII edição, 1965.
+ANJO CONSOLADOR — V19
 
-- Criada a aba Maná, com as orações e exercícios novos do livro organizados por finalidade.
-- Incluídas a oração da manhã e da noite, oração breve da noite, oferecimento diário ao Sagrado Coração, oração da Sagrada Família, orações para estudo, trabalho e refeições.
-- Incluídos o Memento pelos defuntos durante a Missa, oração pelas almas do purgatório, oração pelos agonizantes e oração por um enfermo.
-- Incluídas três devoções próprias de São José: pelos agonizantes, para alcançar uma boa morte e pelas almas do purgatório.
-- Acrescentada a fórmula do Ato heroico de caridade desta edição, sem substituir a fórmula já existente.
-- Criados acessos ao fac-símile para a Ladainha de Todos os Santos e para o método de assistir à Santa Missa.
-- Referências do livro foram associadas a orações que já existiam, sem duplicá-las.
-- Excluída a oração da manhã indicada como própria dos ministros da Igreja e não copiadas as partes próprias do sacerdote do Ordinário da Missa.
-- As concessões de indulgências impressas na edição de 1965 estão identificadas como históricas, não vigentes.
-- Incluídas também orações aos santos arcanjos Miguel, Gabriel e Rafael, aos santos anjos da guarda e a São Joaquim e Sant’Ana.
-- Incluído o PDF original para consulta offline; o PDF é carregado no cache do aplicativo quando aberto pela primeira vez enquanto houver conexão.
+Esta versão acrescenta a ação de graças depois da refeição, a oração da noite completa, a oração breve da noite (Completório) e a tradução do Dies irae do Barão de Paranapiacaba, conforme o Maná ou alimento da alma devota (1965).
+
+O fac-símile original continua incluído. As novas referências abrem diretamente as páginas impressas 19–22 e 74–75. As antigas concessões de indulgências são assinaladas como históricas.
 
 Extraia todos os arquivos para a mesma pasta e publique a pasta inteira na raiz do GitHub Pages. Não renomeie arquivos individuais.
-
-
-Atualização v17: corrigidos os atalhos do botão Novenas. As novenas das almas agora abrem na seção Almas; as entradas e os nove dias da novena de São José foram incluídos na navegação da seção São José.

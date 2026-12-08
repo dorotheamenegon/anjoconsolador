@@ -1,0 +1,10 @@
+ANJO CONSOLADOR — CORREÇÃO DO BOTÃO NOVENAS v17
+
+Correções realizadas:
+1. Novena das Almas — Santo Afonso de Ligório: o atalho agora abre a seção Almas, onde o conteúdo está cadastrado.
+2. Novena das Almas — Padre Victor Jouet: o atalho agora abre a seção Almas, onde estão os atos preparatórios e os dias da novena.
+3. Novena em honra de São José: incluídos na lista interna da seção São José a orientação, a preparação, a oração comum e os nove dias.
+4. Os atalhos passam a aguardar a renderização do destino por até três segundos e mostram uma mensagem caso não o encontrem, em vez de falhar silenciosamente.
+5. Cache do Service Worker atualizado para v17, para substituir a versão anterior após publicação.
+
+Nenhum texto de oração foi removido ou reescrito nesta correção.

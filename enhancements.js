@@ -298,6 +298,23 @@
     return false;
   }
 
+  function showNovenaMessage(message) {
+    if (!ROOT) return;
+    let toast = ROOT.querySelector("#anjo-novena-feedback");
+    if (!toast) {
+      toast = el("p");
+      toast.id = "anjo-novena-feedback";
+      toast.setAttribute("role", "status");
+      toast.setAttribute("aria-live", "polite");
+      toast.style.cssText = `position:fixed;left:16px;right:16px;bottom:86px;z-index:9999;max-width:560px;margin:0 auto;padding:12px 14px;border:1px solid ${colors.gold};border-radius:13px;background:${colors.surface};color:${colors.fg};font:13px/1.45 Outfit,system-ui,sans-serif;box-shadow:0 8px 28px #0008;`;
+      ROOT.append(toast);
+    }
+    toast.textContent = message;
+    toast.hidden = false;
+    window.clearTimeout(toast._hideTimer);
+    toast._hideTimer = window.setTimeout(() => { toast.hidden = true; }, 5000);
+  }
+
   function makeHomeDashboard() {
     if (!ROOT) return;
     const homeSelected = [...ROOT.querySelectorAll("nav button")].some((b) => b.textContent.trim() === "Hoje" && (b.className.includes("text-gold") || b.getAttribute("aria-current") === "page"));
@@ -397,8 +414,8 @@
     const novenaOrdinals = ["primeiro", "segundo", "terceiro", "quarto", "quinto", "sexto", "sétimo", "oitavo", "nono"];
     const savedNovenaTitle = `Novena — ${novenaOrdinals[savedNovenaDay - 1]} dia`;
     const novenaOptions = [
-      { title: "Novena das Almas — Santo Afonso de Ligório", tab: "Mês das Almas", targetTitle: savedNovenaTitle, note: `Nove dias pelas almas do Purgatório. Continuar no dia ${savedNovenaDay}.` },
-      { title: "Novena das Almas — Padre Victor Jouet", tab: "Mês das Almas", targetTitle: "Atos preparatórios e prelúdio", note: "Nove dias de oração pelas almas do Purgatório." },
+      { title: "Novena das Almas — Santo Afonso de Ligório", tab: "Almas", targetTitle: savedNovenaTitle, note: `Nove dias pelas almas do Purgatório. Continuar no dia ${savedNovenaDay}.` },
+      { title: "Novena das Almas — Padre Victor Jouet", tab: "Almas", targetTitle: "Atos preparatórios e prelúdio", note: "Nove dias de oração pelas almas do Purgatório." },
       { title: "Novena em honra de São José", tab: "São José", targetTitle: "Novena em honra de São José — orientações", note: "Preparação de nove dias, com oração comum e meditações." },
       { title: "Novena breve a São José", tab: "São José", targetTitle: "Novena breve", note: "Uma forma breve de devoção a São José." },
       { title: "Novena das virtudes de São José", tab: "São José", targetTitle: "Novena das virtudes", note: "Meditação das virtudes do Patriarca." },
@@ -418,17 +435,38 @@
       const optionNote = el("span", item.note);
       optionNote.style.cssText = `display:block;margin-top:3px;color:${colors.muted};font:11px/1.4 Outfit,system-ui,sans-serif;`;
       option.append(optionTitle, optionNote);
+      option.dataset.novenaTarget = item.targetTitle;
       option.addEventListener("click", () => {
-        const navButton = [...ROOT.querySelectorAll("button")].find((b) => b.textContent.trim() === item.tab);
-        if (navButton) navButton.click();
+        const navRow = ROOT.querySelector("header .overflow-x-auto");
+        const navButtons = [...(navRow || ROOT).querySelectorAll("button")];
+        const normalize = (value) => (value || "").trim().toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        const navButton = navButtons.find((b) => normalize(b.textContent) === normalize(item.tab));
+        if (!navButton) {
+          showNovenaMessage(`Não encontrei a seção “${item.tab}”. Abra a aba correspondente em Orações.`);
+          return;
+        }
+        navButton.click();
+        const startedAt = Date.now();
         const findPrayer = () => {
           const target = [...ROOT.querySelectorAll("button")].find((b) => {
+            if (b === option || b === novenaToggle) return false;
             const label = b.textContent.trim();
             return label === item.targetTitle || label.startsWith(item.targetTitle);
           });
-          if (target) target.click();
+          if (target) {
+            target.click();
+            novenaList.style.display = "none";
+            novenaToggle.setAttribute("aria-expanded", "false");
+            novenaChevron.textContent = "＋";
+            return;
+          }
+          if (Date.now() - startedAt < 3000) {
+            window.setTimeout(findPrayer, 100);
+          } else {
+            showNovenaMessage(`Não encontrei “${item.targetTitle}” na seção ${item.tab}. Confira se a versão mais recente foi publicada e atualize a página.`);
+          }
         };
-        [120, 350, 700].forEach((delay) => window.setTimeout(findPrayer, delay));
+        window.setTimeout(findPrayer, 80);
       });
       novenaList.append(option);
     }

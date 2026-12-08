@@ -40,3 +40,6 @@ ATUALIZAÇÃO V16 — 08/12/2026
 - Nova oração: Hora da Graça Universal — Nossa Senhora Rosa Mística, na seção Nossa Senhora.
 - Inclui 7 Ave-Marias, 3 Glórias ao Pai e atalho para o Salmo 50 já existente.
 - Atribuições de promessas ficam identificadas como conteúdo de devoção privada sem comprovação documental na imagem recebida.
+
+
+Atualização v17: corrigidos os atalhos do botão Novenas. As novenas das almas agora abrem na seção Almas; as entradas e os nove dias da novena de São José foram incluídos na navegação da seção São José.

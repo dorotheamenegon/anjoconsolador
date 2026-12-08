@@ -14,3 +14,6 @@ Atualização: integração de orações selecionadas do livro Maná ou alimento
 - Incluído o PDF original para consulta offline; o PDF é carregado no cache do aplicativo quando aberto pela primeira vez enquanto houver conexão.
 
 Extraia todos os arquivos para a mesma pasta e publique a pasta inteira na raiz do GitHub Pages. Não renomeie arquivos individuais.
+
+
+Atualização v17: corrigidos os atalhos do botão Novenas. As novenas das almas agora abrem na seção Almas; as entradas e os nove dias da novena de São José foram incluídos na navegação da seção São José.
